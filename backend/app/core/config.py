@@ -12,7 +12,6 @@ class Settings(BaseSettings):
     gemini_model: str = "gemini-2.0-flash"
     groq_api_key: str | None = None
     groq_model: str = "llama-3.3-70b-versatile"
-    google_client_id: str | None = None
     primary_ai_provider: str = "gemini"
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
     max_upload_mb: int = 10

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
   Alert, Box, Button, Checkbox, FormControlLabel, IconButton, InputAdornment,
@@ -30,71 +30,12 @@ export default function AuthPage() {
   const [remember, setRemember] = useState(true);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
-  const googleHiddenBtn = useRef(null);
   const { acceptSession } = useAuth();
   const { uiLanguage, setUiLanguage, setTargetLanguage, refreshProfile, t } = useLearning();
   const navigate = useNavigate();
 
   const ne = uiLanguage === "ne";
   const activeMeta = getLangMeta(selectedLang);
-
-  useEffect(() => {
-    const clientId = import.meta.env.VITE_GOOGLE_CLIENT_ID;
-    if (!clientId) return;
-    const init = () => {
-      if (!window.google?.accounts?.id || !googleHiddenBtn.current) return;
-      window.google.accounts.id.initialize({
-        client_id: clientId,
-        callback: async (response) => {
-          setBusy(true);
-          setError("");
-          try {
-            const { data } = await authApi.google(response.credential);
-            acceptSession(data, true);
-            await refreshProfile();
-            navigate("/");
-          } catch (err) {
-            setError(err.response?.data?.detail || "Google sign-in failed.");
-          } finally {
-            setBusy(false);
-          }
-        },
-      });
-      window.google.accounts.id.renderButton(googleHiddenBtn.current, {
-        theme: "outline",
-        size: "large",
-        width: 340,
-      });
-    };
-    if (window.google?.accounts?.id) {
-      init();
-      return;
-    }
-    const script = document.createElement("script");
-    script.src = "https://accounts.google.com/gsi/client";
-    script.async = true;
-    script.defer = true;
-    script.onload = init;
-    document.head.appendChild(script);
-    return () => {
-      script.onload = null;
-    };
-  }, [acceptSession, navigate, refreshProfile]);
-
-  const handleGoogleClick = () => {
-    const clientId = import.meta.env.VITE_GOOGLE_CLIENT_ID;
-    if (!clientId) {
-      setError(
-        ne
-          ? "Google लग-इन प्रयोग गर्न VITE_GOOGLE_CLIENT_ID सेट गर्नुहोस् वा इमेल/डेमो खाता प्रयोग गर्नुहोस्।"
-          : "Google sign-in requires VITE_GOOGLE_CLIENT_ID & backend GOOGLE_CLIENT_ID. Use email login or the Demo Learner Account below."
-      );
-      return;
-    }
-    const clickable = googleHiddenBtn.current?.querySelector("div[role=button]");
-    if (clickable) clickable.click();
-    else window.google?.accounts?.id?.prompt();
-  };
 
   const handleDemo = async () => {
     setError("");
@@ -305,20 +246,6 @@ export default function AuthPage() {
                 <span>{t.logIn}</span>
               </button>
             </Box>
-
-            <Button
-              fullWidth
-              variant="outlined"
-              className="google-btn"
-              onClick={handleGoogleClick}
-              disabled={busy}
-            >
-              <span className="google-g">G</span>
-              <span>{t.continueGoogle}</span>
-            </Button>
-            <div ref={googleHiddenBtn} style={{ display: "none" }} />
-
-            <Box className="auth-or">{t.orDivider}</Box>
 
             {error && (
               <Alert severity="error" sx={{ mb: 2, borderRadius: 2 }}>

@@ -1,9 +1,5 @@
 from fastapi import APIRouter, Depends, HTTPException, status
-from pydantic import BaseModel
 from secrets import token_urlsafe
-from google.auth.transport import requests as google_requests
-from google.oauth2 import id_token
-from app.core.config import settings
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 from app.api.deps import get_current_user
@@ -110,26 +106,3 @@ def update_me(payload: ProfileNameUpdate, db: Session = Depends(get_db), current
     db.commit()
     db.refresh(current_user)
     return current_user
-
-
-class GoogleCredential(BaseModel):
-    credential: str
-
-@router.post("/google", response_model=TokenResponse)
-def google_login(payload: GoogleCredential, db: Session = Depends(get_db)):
-    if not settings.google_client_id:
-        raise HTTPException(status_code=503, detail="Google sign-in is not configured. Set GOOGLE_CLIENT_ID in backend/.env.")
-    try:
-        claims = id_token.verify_oauth2_token(payload.credential, google_requests.Request(), settings.google_client_id)
-    except Exception:
-        raise HTTPException(status_code=401, detail="Google credential could not be verified")
-    email = str(claims.get("email", "")).lower()
-    if not email or not claims.get("email_verified"):
-        raise HTTPException(status_code=401, detail="A verified Google email is required")
-    user = db.scalar(select(User).where(User.email == email))
-    if not user:
-        user = User(name=(claims.get("name") or email.split("@")[0])[:100], email=email, hashed_password=hash_password(token_urlsafe(48)))
-        db.add(user); db.commit(); db.refresh(user)
-    if not user.is_active:
-        raise HTTPException(status_code=403, detail="Account is inactive")
-    return TokenResponse(access_token=create_access_token(str(user.id)), user=user)
