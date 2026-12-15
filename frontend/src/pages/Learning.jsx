@@ -17,9 +17,9 @@ import { getCurriculum, speakText } from "../data/curriculumIndex";
 import { learningApi } from "../api/client";
 
 const datasetLangs = [
-  { value: "ja", label: "Japanese → English" },
-  { value: "ko", label: "Korean → English" },
-  { value: "es", label: "Spanish → English" },
+  { value: "ja", label: "English → Japanese" },
+  { value: "ko", label: "English → Korean" },
+  { value: "es", label: "English → Spanish" },
   { value: "ne", label: "English → Nepali" },
 ];
 
@@ -117,7 +117,9 @@ export default function Learning() {
     if (!currentPracticeItem) return;
     const guess = practiceInput.trim().toLowerCase();
     const expectedReading = (currentPracticeItem.reading || "").toLowerCase();
-    const expectedMeaning = (ne ? currentPracticeItem.meaningNe : currentPracticeItem.meaningEn || "").toLowerCase();
+    const expectedMeaning = (
+  (ne ? currentPracticeItem.meaningNe : currentPracticeItem.meaningEn) || ""
+).toLowerCase();
     const ok =
       guess.length > 0 &&
       (expectedReading.includes(guess) ||

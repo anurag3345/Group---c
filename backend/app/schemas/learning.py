@@ -16,9 +16,9 @@ class TextRequest(BaseModel):
 class ConversationRequest(BaseModel):
     message: str = Field(min_length=1, max_length=5000)
     language: str = "en"
-    topic: str = "everyday conversation"
+    topic: str = Field(default="everyday conversation", min_length=1, max_length=120)
     mode: str = "conversation"
-    session_id: str | None = None
+    session_id: str | None = Field(default=None, max_length=80)
 
 class ReadingRequest(BaseModel):
     text: str = Field(min_length=30, max_length=30000)

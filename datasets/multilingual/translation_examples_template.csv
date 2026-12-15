@@ -1,0 +1,10 @@
+
+example_id,source_language,target_language,source_text,target_text,dataset_source,license,review_status
+EX-001,eng,jpn,,,,pending
+EX-002,eng,kor,,,,pending
+EX-003,eng,spa,,,,pending
+EX-004,eng,npi,,,,pending
+EX-005,jpn,eng,,,,pending
+EX-006,kor,eng,,,,pending
+EX-007,spa,eng,,,,pending
+EX-008,npi,eng,,,,pending

@@ -1,0 +1,10 @@
+
+case_id,feature,source_language,target_language,input_text,reference_output,expected_behavior,review_status,reviewer,notes
+TR-001,translation,eng,jpn,Example English sentence,Reference Japanese translation,Preserve original meaning,pending,,
+TR-002,translation,eng,kor,Example English sentence,Reference Korean translation,Preserve original meaning,pending,,
+TR-003,translation,eng,spa,Example English sentence,Reference Spanish translation,Preserve original meaning,pending,,
+TR-004,translation,eng,npi,Example English sentence,Reference Nepali translation,Preserve original meaning,pending,,
+GR-001,grammar,eng,eng,Example sentence with grammatical errors,Corrected sentence,Correct grammar without changing meaning,pending,,
+GR-002,grammar,jpn,jpn,Example Japanese sentence,Verified corrected sentence,Explain the correction,pending,,
+VC-001,vocabulary,eng,eng,Example learning passage,Reference vocabulary items,Extract useful words with meanings,pending,,
+RD-001,reading,eng,eng,Example educational passage,Reference comprehension points,Generate accurate questions and answers,pending,,
