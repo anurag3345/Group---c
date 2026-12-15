@@ -1,5 +1,6 @@
 from fastapi import APIRouter, Depends, File, HTTPException, UploadFile
 from sqlalchemy.orm import Session
+
 from app.api.deps import get_optional_user
 from app.core.config import settings
 from app.database.connection import get_db
@@ -9,34 +10,113 @@ from app.services.ai_service import ai_service, AIServiceError
 from app.services.document_service import extract_pdf_text
 from app.services.prompt_service import reading_prompt
 
-router = APIRouter(prefix="/reading", tags=["Reading Assistant"])
 
-def analyze(text: str, output_language: str, explanation_language: str):
+router = APIRouter(
+    prefix="/reading",
+    tags=["Reading Assistant"],
+)
+
+
+def analyze(
+    text: str,
+    output_language: str,
+    explanation_language: str,
+):
     try:
-        return ai_service.generate_json(reading_prompt(text, output_language, explanation_language))
+        return ai_service.generate_json(
+            reading_prompt(
+                text,
+                output_language,
+                explanation_language,
+            )
+        )
     except AIServiceError as exc:
         raise HTTPException(503, str(exc))
 
+
 @router.post("/text")
-def analyze_text(payload: ReadingRequest, db: Session = Depends(get_db), user=Depends(get_optional_user)):
-    if payload.output_language not in SUPPORTED_LANGUAGES or payload.explanation_language not in SUPPORTED_LANGUAGES:
+def analyze_text(
+    payload: ReadingRequest,
+    db: Session = Depends(get_db),
+    user=Depends(get_optional_user),
+):
+    if (
+        payload.output_language not in SUPPORTED_LANGUAGES
+        or payload.explanation_language not in SUPPORTED_LANGUAGES
+    ):
         raise HTTPException(422, "Unsupported language")
-    result = analyze(payload.text, payload.output_language, payload.explanation_language)
-    db.add(LearningActivity(user_id=user.id if user else None, activity_type="reading_text",
-        input_text=payload.text, result=result))
+
+    result = analyze(
+        payload.text,
+        payload.output_language,
+        payload.explanation_language,
+    )
+
+    db.add(
+        LearningActivity(
+            user_id=user.id if user else None,
+            activity_type="reading_text",
+            input_text=payload.text,
+            result=result,
+        )
+    )
+
     db.commit()
+
     return result
 
+
 @router.post("/pdf")
-async def analyze_pdf(file: UploadFile = File(...), output_language: str = "en",
-                     explanation_language: str = "en", db: Session = Depends(get_db),
-                     user=Depends(get_optional_user)):
-    if output_language not in SUPPORTED_LANGUAGES or explanation_language not in SUPPORTED_LANGUAGES:
+async def analyze_pdf(
+    file: UploadFile = File(...),
+    output_language: str = "en",
+    explanation_language: str = "en",
+    db: Session = Depends(get_db),
+    user=Depends(get_optional_user),
+):
+    if (
+        output_language not in SUPPORTED_LANGUAGES
+        or explanation_language not in SUPPORTED_LANGUAGES
+    ):
         raise HTTPException(422, "Unsupported language")
-    filename, text = await extract_pdf_text(file, settings.max_upload_mb * 1024 * 1024)
-    result = analyze(text, output_language, explanation_language)
-    db.add(DocumentRecord(user_id=user.id if user else None, filename=filename, extracted_text=text))
-    db.add(LearningActivity(user_id=user.id if user else None, activity_type="reading_pdf",
-        input_text=filename, result=result))
+
+    filename, extracted_text = await extract_pdf_text(
+        file,
+        settings.max_upload_mb * 1024 * 1024,
+    )
+
+    result = analyze(
+        extracted_text,
+        output_language,
+        explanation_language,
+    )
+
+    document_id = None
+
+    # Persist documents for signed-in users so ownership can be verified.
+    if user:
+        document = DocumentRecord(
+            user_id=user.id,
+            filename=filename,
+            extracted_text=extracted_text,
+        )
+        db.add(document)
+        db.flush()
+        document_id = document.id
+
+    db.add(
+        LearningActivity(
+            user_id=user.id if user else None,
+            activity_type="reading_pdf",
+            input_text=filename,
+            result=result,
+        )
+    )
+
     db.commit()
-    return {"filename": filename, **result}
+
+    return {
+        **result,
+        "filename": filename,
+        "document_id": document_id,
+    }
