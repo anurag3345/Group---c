@@ -1,0 +1,6 @@
+dataset_name,purpose,languages,official_source,license_or_access,planned_usage,status
+Tatoeba,Parallel sentence translations,English Japanese Korean Spanish Nepali,https://tatoeba.org/en/downloads,CC BY 2.0 FR and some CC0; individual attribution and license checks required,Curated attributed translation examples,Collected and structurally validated
+FLORES-200,Multilingual machine translation benchmark,English Japanese Korean Spanish Nepali,https://github.com/facebookresearch/flores,CC BY-SA 4.0,Prompt development on dev and final evaluation on devtest,Collected and validated
+OPUS-100,English-centric parallel corpus,English Japanese Korean Spanish Nepali,https://opus.nlpl.eu/OPUS-100,Verify component-level license before redistribution,Additional translation evaluation using dev and test,Collected and alignment validated
+Universal Dependencies,Linguistic annotations and grammar reference,English Japanese Korean Spanish Nepali,https://universaldependencies.org/,English Japanese Korean Nepali CC BY-SA 4.0; Spanish AnCora CC BY 4.0,Grammar reference and linguistic test design,Collected and inspected
+Team-authored examples,Learning examples and evaluation cases,English Japanese Korean Spanish Nepali,Original team-created content,Record contributors and review examples,Prompts vocabulary grammar reading quizzes and conversation,To be prepared

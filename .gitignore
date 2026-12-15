@@ -57,3 +57,9 @@ tmp/
 
 # Generated evaluation reports
 ai/evaluation/reports/generated/
+
+# Downloaded external datasets
+datasets/raw/
+
+# Vite generated cache
+**/.vite/
