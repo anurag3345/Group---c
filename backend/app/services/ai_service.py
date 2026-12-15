@@ -45,12 +45,19 @@ class AIService:
             model=settings.groq_model,
             messages=[{"role": "user", "content": prompt}],
             temperature=0.3,
+            max_tokens=1200,
         )
 
         return response.choices[0].message.content or ""
 
     def generate(self, prompt: str) -> str:
-        primary = settings.primary_ai_provider.lower()
+        primary = settings.primary_ai_provider.lower().strip()
+        if primary not in {"gemini", "groq"}:
+            logger.warning(
+                "Invalid primary AI provider %r; using gemini",
+                primary,
+            )
+            primary = "gemini"
 
         providers = (
             ["gemini", "groq"]

@@ -9,9 +9,9 @@ class Settings(BaseSettings):
     secret_key: str = "CHANGE_THIS_TO_A_LONG_RANDOM_SECRET"
     access_token_expire_minutes: int = 60
     gemini_api_key: str | None = None
-    gemini_model: str = "gemini-2.0-flash"
+    gemini_model: str = "gemini-3.5-flash-lite"
     groq_api_key: str | None = None
-    groq_model: str = "llama-3.3-70b-versatile"
+    groq_model: str = "qwen/qwen3.8-27b"
     primary_ai_provider: str = "gemini"
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
     max_upload_mb: int = 10

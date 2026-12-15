@@ -1,7 +1,7 @@
 import fitz
 from fastapi import HTTPException, UploadFile
 
-async def extract_pdf_text(file: UploadFile, max_bytes: int) -> tuple[str, str]:
+async def extract_pdf_text(file: UploadFile, max_bytes: int) -> tuple[str, str, int]:
     if not file.filename or not file.filename.lower().endswith(".pdf"):
         raise HTTPException(400, "Only PDF files are supported")
     content = await file.read(max_bytes + 1)
@@ -16,4 +16,4 @@ async def extract_pdf_text(file: UploadFile, max_bytes: int) -> tuple[str, str]:
         raise HTTPException(400, f"Could not read PDF: {exc}")
     if not text.strip():
         raise HTTPException(422, "No selectable text found. Scanned PDFs need OCR, which is not included yet.")
-    return file.filename, text[:30000]
+    return file.filename, text[:30000], len(content)

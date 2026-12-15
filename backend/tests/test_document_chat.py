@@ -53,6 +53,10 @@ def document_chat_environment(monkeypatch):
     document = DocumentRecord(
         user_id=owner.id,
         filename="physics-notes.pdf",
+        file_type="pdf",
+        file_size_bytes=100,
+        storage_path="",
+        processing_status="completed",
         extracted_text="Newton's second law states that force equals mass multiplied by acceleration.",
     )
     db.add(document)
@@ -179,6 +183,10 @@ def test_document_session_must_match_document(document_chat_environment):
     another_document = DocumentRecord(
         user_id=env["owner"].id,
         filename="chemistry-notes.pdf",
+        file_type="pdf",
+        file_size_bytes=100,
+        storage_path="",
+        processing_status="completed",
         extracted_text="Chemical reactions involve changes in substances.",
     )
 

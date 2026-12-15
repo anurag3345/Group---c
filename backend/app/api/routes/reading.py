@@ -52,16 +52,16 @@ def analyze_text(
         payload.explanation_language,
     )
 
-    db.add(
-        LearningActivity(
-            user_id=user.id if user else None,
-            activity_type="reading_text",
-            input_text=payload.text,
-            result=result,
+    if user:
+        db.add(
+            LearningActivity(
+                user_id=user.id,
+                activity_type="reading_text",
+                input_text=payload.text,
+                result=result,
+            )
         )
-    )
-
-    db.commit()
+        db.commit()
 
     return result
 
@@ -80,7 +80,7 @@ async def analyze_pdf(
     ):
         raise HTTPException(422, "Unsupported language")
 
-    filename, extracted_text = await extract_pdf_text(
+    filename, extracted_text, file_size_bytes = await extract_pdf_text(
         file,
         settings.max_upload_mb * 1024 * 1024,
     )
@@ -98,22 +98,26 @@ async def analyze_pdf(
         document = DocumentRecord(
             user_id=user.id,
             filename=filename,
+            file_type="pdf",
+            file_size_bytes=file_size_bytes,
+            storage_path="",
+            processing_status="completed",
             extracted_text=extracted_text,
         )
         db.add(document)
         db.flush()
         document_id = document.id
 
-    db.add(
-        LearningActivity(
-            user_id=user.id if user else None,
-            activity_type="reading_pdf",
-            input_text=filename,
-            result=result,
+    if user:
+        db.add(
+            LearningActivity(
+                user_id=user.id,
+                activity_type="reading_pdf",
+                input_text=filename,
+                result=result,
+            )
         )
-    )
-
-    db.commit()
+        db.commit()
 
     return {
         **result,

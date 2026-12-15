@@ -4,7 +4,7 @@ from sqlalchemy.pool import StaticPool
 
 from app.api.deps import _resolve_user
 from app.services.ai_service import AIService, AIServiceError
-from app.services.prompt_service import conversation_prompt
+from app.services.prompt_service import conversation_prompt, learning_prompt
 
 
 def test_invalid_jwt_subject_is_rejected(monkeypatch):
@@ -142,3 +142,51 @@ def test_general_conversation_prompt_does_not_require_pdf():
 
     assert "Hello!" in prompt
     assert "PDF CONTENT" not in prompt
+
+
+def test_learning_prompts_keep_language_learning_outputs_task_specific():
+    vocabulary = learning_prompt(
+        "vocabulary", "I like apples.", "ja", "en", "easy"
+    )
+    grammar = learning_prompt(
+        "grammar", "I like apples.", "ja", "en", "easy"
+    )
+    correction = learning_prompt(
+        "correction", "I like apples.", "ja", "en", "easy"
+    )
+    quiz = learning_prompt(
+        "quiz", "Apples grow on trees.", "en", "en", "easy"
+    )
+
+    assert "give natural equivalents in the learning language" in vocabulary
+    assert '"items":[' in vocabulary
+    assert "target-language rendering rather than a correction to the source" in grammar
+    assert "natural learning-language rendering and label that distinction" in correction
+    assert '"corrected_text"' in correction
+    assert "grounded in the supplied text" in quiz
+    assert "answer_index is an integer" in quiz
+
+
+def test_conversation_prompt_requests_natural_prose_not_json():
+    prompt = conversation_prompt(
+        message="What does this phrase mean?",
+        language="es",
+        topic="everyday conversation",
+        mode="conversation",
+    )
+
+    assert "not as JSON or a serialized object" in " ".join(prompt.split())
+    assert "What does this phrase mean?" in prompt
+
+
+def test_learning_activity_result_is_compatible_with_output_text_column():
+    from app.models.activity import LearningActivity
+
+    activity = LearningActivity(
+        activity_type="translation",
+        input_text="hello",
+    )
+    activity.result = {"translation": "नमस्ते"}
+
+    assert activity.output_text == '{"translation": "नमस्ते"}'
+    assert activity.result == {"translation": "नमस्ते"}

@@ -73,6 +73,9 @@ Return valid JSON only with this schema:
 
 Use 3 walkthroughs, 5 vocabulary items and 3 questions.
 Keep explanations appropriate to the level.
+Write explanations in the requested explanation language and avoid generic
+introductions. Ground each question in the supplied sentence pairs, use exactly
+one correct option, and ensure answer_index identifies that option.
 Do not claim the dataset contains grammar labels or proficiency levels.
 Preserve supplied sentences exactly.
 If a sentence is too short or ambiguous, say so rather than inventing a grammar rule.
@@ -85,16 +88,17 @@ DATASET SENTENCE PAIRS:
     except AIServiceError as exc:
         raise HTTPException(503, str(exc)) from exc
 
-    db.add(
-        LearningActivity(
-            user_id=user.id if user else None,
-            activity_type="dataset_lesson",
-            source_language=payload.language,
-            input_text="Dataset-powered mini lesson",
-            result=result,
+    if user:
+        db.add(
+            LearningActivity(
+                user_id=user.id,
+                activity_type="dataset_lesson",
+                source_language=payload.language,
+                input_text="Dataset-powered mini lesson",
+                result=result,
+            )
         )
-    )
-    db.commit()
+        db.commit()
 
     return {
         **result,

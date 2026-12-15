@@ -15,6 +15,8 @@ import { useLearning } from "../context/LearningContext";
 import { getLangMeta } from "../data/i18n";
 import { getCurriculum, speakText } from "../data/curriculumIndex";
 import { learningApi } from "../api/client";
+import AIResponse from "../components/AIResponse";
+import { getReadableError } from "../utils/aiResponse";
 
 const datasetLangs = [
   { value: "ja", label: "English → Japanese" },
@@ -173,16 +175,21 @@ export default function Learning() {
   const [aiBusy, setAiBusy] = useState(false);
   const [aiError, setAiError] = useState("");
   const [examples, setExamples] = useState([]);
+  const [examplesError, setExamplesError] = useState("");
   const [datasetBusy, setDatasetBusy] = useState(false);
+  const [datasetResult, setDatasetResult] = useState(null);
+  const [datasetError, setDatasetError] = useState("");
   const datasetLang = targetLanguage === "en" ? "ne" : targetLanguage;
 
   const loadExamples = async () => {
     setDatasetBusy(true);
+    setExamplesError("");
     try {
       const res = await learningApi.datasetExamples(datasetLang, 4);
       setExamples(res.data.examples || []);
-    } catch {
+    } catch (e) {
       setExamples([]);
+      setExamplesError(getReadableError(e, "Could not load sentence examples."));
     } finally {
       setDatasetBusy(false);
     }
@@ -193,6 +200,27 @@ export default function Learning() {
       loadExamples();
     }
   }, [viewMode, targetLanguage]);
+
+  const generateDatasetLesson = async () => {
+    setDatasetBusy(true);
+    setDatasetError("");
+    setDatasetResult(null);
+    try {
+      const response = await learningApi.datasetLesson({
+        language: datasetLang,
+        explanation_language: uiLanguage,
+        difficulty: "easy",
+      });
+      setDatasetResult(response.data);
+    } catch (e) {
+      setDatasetError(getReadableError(
+        e,
+        "Could not generate a dataset lesson. Check the backend and AI provider."
+      ));
+    } finally {
+      setDatasetBusy(false);
+    }
+  };
 
   const runAiTask = async (task) => {
     setAiBusy(true);
@@ -205,7 +233,7 @@ export default function Learning() {
           : (await learningApi.task(task, { text, language: targetLanguage, explanation_language: uiLanguage, difficulty: "easy" })).data;
       setAiResult(data);
     } catch (e) {
-      setAiError(e.response?.data?.detail || "Request failed. Check backend AI keys.");
+      setAiError(getReadableError(e, "The request failed. Please try again."));
     } finally {
       setAiBusy(false);
     }
@@ -613,9 +641,7 @@ export default function Learning() {
                 ) : aiError ? (
                   <Alert severity="error">{aiError}</Alert>
                 ) : aiResult ? (
-                  <pre style={{ margin: 0, whiteSpace: "pre-wrap", fontSize: 12 }}>
-                    {JSON.stringify(aiResult, null, 2)}
-                  </pre>
+                  <AIResponse value={aiResult} />
                 ) : (
                   <Typography fontSize={12.5} color="text.secondary">
                     {ne
@@ -630,6 +656,25 @@ export default function Learning() {
             <Typography fontSize={14} fontWeight={700} sx={{ mb: 1.2 }}>
               {datasetLangs.find((d) => d.value === datasetLang)?.label}
             </Typography>
+            <Stack direction="row" spacing={1} alignItems="center" sx={{ mb: 1 }}>
+              <Button
+                size="small"
+                className="listen-purple-btn"
+                disabled={datasetBusy}
+                onClick={generateDatasetLesson}
+                startIcon={<AutoAwesomeRoundedIcon />}
+              >
+                {ne ? "डेटासेट पाठ बनाउनुहोस्" : "Generate Dataset Lesson"}
+              </Button>
+              {datasetBusy && <CircularProgress size={18} />}
+            </Stack>
+            {datasetError && <Alert severity="error" sx={{ mb: 1 }}>{datasetError}</Alert>}
+            {datasetResult && (
+              <Paper className="pronounce-card" elevation={0} sx={{ mb: 1.5 }}>
+                <AIResponse value={datasetResult} />
+              </Paper>
+            )}
+            {examplesError && <Alert severity="error" sx={{ mb: 1 }}>{examplesError}</Alert>}
             <Stack spacing={1}>
               {examples.map((ex, i) => (
                 <Paper key={i} className="test-history-row" elevation={0}>

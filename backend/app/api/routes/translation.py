@@ -19,8 +19,9 @@ def translate(payload: TranslationRequest, db: Session = Depends(get_db), user=D
         result = ai_service.generate_json(translation_prompt(payload.text, payload.source_language, payload.target_language))
     except AIServiceError as exc:
         raise HTTPException(503, str(exc))
-    db.add(LearningActivity(user_id=user.id if user else None, activity_type="translation",
-        source_language=payload.source_language, target_language=payload.target_language,
-        input_text=payload.text, result=result))
-    db.commit()
+    if user:
+        db.add(LearningActivity(user_id=user.id, activity_type="translation",
+            source_language=payload.source_language, target_language=payload.target_language,
+            input_text=payload.text, result=result))
+        db.commit()
     return result

@@ -21,7 +21,8 @@ def learning_task(task: str, payload: TextRequest, db: Session = Depends(get_db)
         result = ai_service.generate_json(learning_prompt(task, payload.text, payload.language, payload.explanation_language, payload.difficulty.lower()))
     except AIServiceError as exc:
         raise HTTPException(503, str(exc))
-    db.add(LearningActivity(user_id=user.id if user else None, activity_type=task,
-        source_language=payload.language, input_text=payload.text, result=result))
-    db.commit()
+    if user:
+        db.add(LearningActivity(user_id=user.id, activity_type=task,
+            source_language=payload.language, input_text=payload.text, result=result))
+        db.commit()
     return result

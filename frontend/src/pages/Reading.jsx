@@ -19,6 +19,8 @@ import SendRoundedIcon from "@mui/icons-material/SendRounded";
 import { learningApi } from "../api/client";
 import { useLearning } from "../context/LearningContext";
 import { LANGUAGES } from "../data/i18n";
+import AIResponse from "../components/AIResponse";
+import { getReadableError } from "../utils/aiResponse";
 
 export default function Reading() {
   const navigate = useNavigate();
@@ -89,10 +91,7 @@ export default function Reading() {
         setDocumentId(data.document_id || null);
       }
     } catch (e) {
-      setError(
-        e.response?.data?.detail ||
-        "Unable to analyze this material."
-      );
+      setError(getReadableError(e, "Unable to analyze this material."));
     } finally {
       setBusy(false);
     }
@@ -165,10 +164,7 @@ export default function Reading() {
         },
       ]);
     } catch (e) {
-      setChatError(
-        e.response?.data?.detail ||
-        "Unable to send your question. Please try again."
-      );
+      setChatError(getReadableError(e, "Unable to send your question. Please try again."));
       setChatInput(message);
     } finally {
       setChatBusy(false);
@@ -310,15 +306,9 @@ export default function Reading() {
             ) : error ? (
               <Alert severity="error">{error}</Alert>
             ) : result ? (
-              <pre
-                style={{
-                  margin: 0,
-                  whiteSpace: "pre-wrap",
-                  fontSize: 12,
-                }}
-              >
-                {JSON.stringify(result, null, 2)}
-              </pre>
+              <Box sx={{ maxHeight: 520, overflowY: "auto" }}>
+                <AIResponse value={result} />
+              </Box>
             ) : (
               <Typography fontSize={12.5} color="text.secondary">
                 {ne
@@ -411,15 +401,16 @@ export default function Reading() {
                             : "Polyglot AI"}
                         </Typography>
 
-                        <Typography
-                          fontSize={13.5}
-                          sx={{
-                            whiteSpace: "pre-wrap",
-                            overflowWrap: "anywhere",
-                          }}
-                        >
-                          {item.content}
-                        </Typography>
+                        {item.role === "assistant" ? (
+                          <AIResponse value={item.content} />
+                        ) : (
+                          <Typography
+                            fontSize={13.5}
+                            sx={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}
+                          >
+                            {item.content}
+                          </Typography>
+                        )}
                       </Box>
                     </Box>
                   ))}
