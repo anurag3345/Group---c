@@ -1,0 +1,208 @@
+export const curriculumNe = {
+  code: "ne",
+  scripts: [
+    {
+      id: "vowels",
+      labelEn: "Vowels (स्वर वर्ण)",
+      labelNe: "स्वर वर्ण (अ–अः)",
+      descEn: "Nepali Devanagari begins with 11 pure vowels written from left to right under a top bar (डिको).",
+      descNe: "देवनागरी लिपिमा माथि डिको तानेर बायाँबाट दायाँ लेखिने ११ शुद्ध स्वर वर्णहरू हुन्छन्।",
+      chars: [
+        { char: "अ", reading: "a", ipa: "/ʌ/", pronEn: "Short 'uh' like 'a' in 'about'.", pronNe: "'अ' जस्तै छोटो र सहज उच्चारण गर्नुहोस्।", example: "अमर (amar)", exampleMeaningEn: "Immortal", exampleMeaningNe: "अमर / अनन्त", distractors: ["aa", "i"] },
+        { char: "आ", reading: "ā", ipa: "/aː/", pronEn: "Long 'aa' like 'a' in 'father'.", pronNe: "'आ' जस्तै मुख पूरा खोलेर उच्चारण गर्नुहोस्।", example: "आमा (āmā)", exampleMeaningEn: "Mother", exampleMeaningNe: "आमा", distractors: ["a", "u"] },
+        { char: "इ", reading: "i", ipa: "/i/", pronEn: "Crisp 'i' as in 'bit' or 'ee'.", pronNe: "छोटो र सफा 'इ' उच्चारण गर्नुहोस्।", example: "इनार (inār)", exampleMeaningEn: "Well", exampleMeaningNe: "इनार", distractors: ["u", "e"] },
+        { char: "उ", reading: "u", ipa: "/u/", pronEn: "Rounded 'u' sound.", pronNe: "ओठ गोलो पारेर 'उ' उच्चारण गर्नुहोस्।", example: "उकालो (ukālo)", exampleMeaningEn: "Uphill", exampleMeaningNe: "उकालो", distractors: ["i", "o"] },
+        { char: "ए", reading: "e", ipa: "/e/", pronEn: "Clear 'ay/e' without gliding.", pronNe: "स्पष्ट 'ए' उच्चारण गर्नुहोस्।", example: "एक (ek)", exampleMeaningEn: "One", exampleMeaningNe: "एक", distractors: ["o", "a"] },
+        { char: "ओ", reading: "o", ipa: "/o/", pronEn: "Clear 'o' sound.", pronNe: "स्पष्ट 'ओ' उच्चारण गर्नुहोस्।", example: "ओखर (okhar)", exampleMeaningEn: "Walnut", exampleMeaningNe: "ओखर", distractors: ["e", "u"] },
+      ],
+    },
+    {
+      id: "consonants",
+      labelEn: "Consonants (व्यञ्जन वर्ण)",
+      labelNe: "व्यञ्जन वर्ण (क–ज्ञ)",
+      descEn: "Consonants carry an inherent 'a' sound unless changed by a vowel sign (मात्रा).",
+      descNe: "मात्रा नलाग्दा प्रत्येक व्यञ्जनमा स्वाभाविक 'अ' ध्वनि जोडिएको हुन्छ।",
+      chars: [
+        { char: "क", reading: "ka", ipa: "/kʌ/", pronEn: "Unaspirated 'k' + 'a'.", pronNe: "साधारण 'क' उच्चारण।", example: "कलम (kalam)", exampleMeaningEn: "Pen", exampleMeaningNe: "कलम", distractors: ["kha", "ga"] },
+        { char: "ख", reading: "kha", ipa: "/kʰʌ/", pronEn: "Aspirated 'k' with a puff of air.", pronNe: "हल्का साससहित महाप्राण 'ख' उच्चारण।", example: "खाना (khānā)", exampleMeaningEn: "Food", exampleMeaningNe: "खाना", distractors: ["ka", "gha"] },
+        { char: "ग", reading: "ga", ipa: "/gʌ/", pronEn: "Voiced 'g' as in 'go'.", pronNe: "सहज 'ग' उच्चारण।", example: "घर (ghar)", exampleMeaningEn: "House (gh)", exampleMeaningNe: "घर (घ)", distractors: ["ka", "ja"] },
+        { char: "म", reading: "ma", ipa: "/mʌ/", pronEn: "Clear 'm' + 'a'.", pronNe: "स्पष्ट 'म' उच्चारण।", example: "माया (māyā)", exampleMeaningEn: "Love", exampleMeaningNe: "माया", distractors: ["na", "pa"] },
+        { char: "न", reading: "na", ipa: "/nʌ/", pronEn: "Clear 'n' + 'a'.", pronNe: "स्पष्ट 'न' उच्चारण।", example: "नमस्ते (namaste)", exampleMeaningEn: "Hello", exampleMeaningNe: "नमस्ते", distractors: ["ma", "ta"] },
+      ],
+    },
+    {
+      id: "matras",
+      labelEn: "Vowel Signs (मात्रा)",
+      labelNe: "मात्रा अभ्यास (ा, ि, ु, े, ो)",
+      descEn: "Attach vowel signs around a consonant to change its vowel sound.",
+      descNe: "व्यञ्जनको स्वर ध्वनि बदल्न चारैतिर मात्रा जोडिन्छ।",
+      chars: [
+        { char: "का", reading: "kā", ipa: "/kaː/", pronEn: "क + ा = kā.", pronNe: "क + ा = का।", example: "काका (kākā)", exampleMeaningEn: "Uncle", exampleMeaningNe: "काका", distractors: ["ki", "ku"] },
+        { char: "कि", reading: "ki", ipa: "/ki/", pronEn: "क + ि = ki.", pronNe: "क + ि = कि।", example: "किताब (kitāb)", exampleMeaningEn: "Book", exampleMeaningNe: "किताब", distractors: ["ka", "ko"] },
+        { char: "कु", reading: "ku", ipa: "/ku/", pronEn: "क + ु = ku.", pronNe: "क + ु = कु।", example: "कुकुर (kukur)", exampleMeaningEn: "Dog", exampleMeaningNe: "कुकुर", distractors: ["ke", "ka"] },
+        { char: "के", reading: "ke", ipa: "/ke/", pronEn: "क + े = ke.", pronNe: "क + े = के।", example: "केरा (kerā)", exampleMeaningEn: "Banana", exampleMeaningNe: "केरा", distractors: ["ko", "ki"] },
+      ],
+    },
+  ],
+  vocabCategories: [
+    {
+      id: "greetings",
+      labelEn: "Greetings",
+      labelNe: "अभिवादन",
+      items: [
+        { word: "नमस्ते", reading: "Namaste", meaningEn: "Hello / Respectful greeting", meaningNe: "नमस्ते / आदरपूर्ण अभिवादन", example: "नमस्ते, तपाईंलाई कस्तो छ?", exampleMeaningEn: "Hello, how are you?", exampleMeaningNe: "नमस्ते, तपाईंलाई कस्तो छ?" },
+        { word: "धन्यवाद", reading: "Dhanyabād", meaningEn: "Thank you", meaningNe: "धन्यवाद", example: "सहयोगको लागि धन्यवाद।", exampleMeaningEn: "Thank you for your help.", exampleMeaningNe: "सहयोगको लागि धन्यवाद।" },
+        { word: "माफ गर्नुहोस्", reading: "Māph garnuhos", meaningEn: "Excuse me / Sorry", meaningNe: "माफ गर्नुहोस्", example: "माफ गर्नुहोस्, समय कति भयो?", exampleMeaningEn: "Excuse me, what time is it?", exampleMeaningNe: "माफ गर्नुहोस्, समय कति भयो?" },
+        { word: "शुभ प्रभात", reading: "Shubha prabhāt", meaningEn: "Good morning", meaningNe: "शुभ प्रभात", example: "शुभ प्रभात! चिया खानुभयो?", exampleMeaningEn: "Good morning! Did you have tea?", exampleMeaningNe: "शुभ प्रभात! चिया खानुभयो?" },
+      ],
+    },
+    {
+      id: "numbers",
+      labelEn: "Numbers",
+      labelNe: "सङ्ख्या",
+      items: [
+        { word: "एक", reading: "Ek", meaningEn: "One (1)", meaningNe: "एक (१)", example: "मलाई एक कप चिया दिनुहोस्।", exampleMeaningEn: "Give me one cup of tea.", exampleMeaningNe: "मलाई एक कप चिया दिनुहोस्।" },
+        { word: "दुई", reading: "Duī", meaningEn: "Two (2)", meaningNe: "दुई (२)", example: "दुई वटा स्याउ छन्।", exampleMeaningEn: "There are two apples.", exampleMeaningNe: "दुई वटा स्याउ छन्।" },
+        { word: "तीन", reading: "Tīn", meaningEn: "Three (3)", meaningNe: "तीन (३)", example: "तीन बजे भेटौं।", exampleMeaningEn: "Let's meet at 3 o'clock.", exampleMeaningNe: "तीन बजे भेटौं।" },
+        { word: "दस", reading: "Das", meaningEn: "Ten (10)", meaningNe: "दस (१०)", example: "दस मिनेट पर्खनुहोस्।", exampleMeaningEn: "Wait ten minutes.", exampleMeaningNe: "दस मिनेट पर्खनुहोस्।" },
+      ],
+    },
+    {
+      id: "food",
+      labelEn: "Food & Drinks",
+      labelNe: "खाना र पेय",
+      items: [
+        { word: "पानी", reading: "Pānī", meaningEn: "Water", meaningNe: "पानी", example: "म चिसो पानी पिउँछु।", exampleMeaningEn: "I drink cold water.", exampleMeaningNe: "म चिसो पानी पिउँछु।" },
+        { word: "भात", reading: "Bhāt", meaningEn: "Cooked rice", meaningNe: "भात", example: "हामी दाल भात खान्छौं।", exampleMeaningEn: "We eat lentils and rice.", exampleMeaningNe: "हामी दाल भात खान्छौं।" },
+        { word: "चिया", reading: "Chiyā", meaningEn: "Tea", meaningNe: "चिया", example: "बिहान तातो चिया मिठो हुन्छ।", exampleMeaningEn: "Hot tea is tasty in the morning.", exampleMeaningNe: "बिहान तातो चिया मिठो हुन्छ।" },
+        { word: "रोटी", reading: "Roṭī", meaningEn: "Flatbread / Bread", meaningNe: "रोटी", example: "आमा रोटी बनाउनुहुन्छ।", exampleMeaningEn: "Mother makes roti.", exampleMeaningNe: "आमा रोटी बनाउनुहुन्छ।" },
+      ],
+    },
+    {
+      id: "family",
+      labelEn: "Family & Colors",
+      labelNe: "परिवार र रङ",
+      items: [
+        { word: "आमा", reading: "Āmā", meaningEn: "Mother", meaningNe: "आमा", example: "मेरी आमा घरमा हुनुहुन्छ।", exampleMeaningEn: "My mother is at home.", exampleMeaningNe: "मेरी आमा घरमा हुनुहुन्छ।" },
+        { word: "बुबा", reading: "Bubā", meaningEn: "Father", meaningNe: "बुबा", example: "मेरो बुबा शिक्षक हुनुहुन्छ।", exampleMeaningEn: "My father is a teacher.", exampleMeaningNe: "मेरो बुबा शिक्षक हुनुहुन्छ।" },
+        { word: "रातो", reading: "Rāto", meaningEn: "Red", meaningNe: "रातो", example: "रातो फूल सुन्दर छ।", exampleMeaningEn: "The red flower is beautiful.", exampleMeaningNe: "रातो फूल सुन्दर छ।" },
+        { word: "नीलो", reading: "Nīlo", meaningEn: "Blue", meaningNe: "नीलो", example: "आकाश नीलो छ।", exampleMeaningEn: "The sky is blue.", exampleMeaningNe: "आकाश नीलो छ।" },
+      ],
+    },
+  ],
+  grammar: [
+    {
+      id: "ne-sov",
+      titleEn: "1. Nepali Sentence Structure (Subject + Object + Verb)",
+      titleNe: "१. नेपाली वाक्य संरचना (कर्ता + कर्म + क्रिया)",
+      explanationEn: "Nepali places the verb at the end of the sentence and matches the verb ending to the subject and politeness level.",
+      explanationNe: "नेपाली भाषामा क्रिया वाक्यको अन्त्यमा राखिन्छ र कर्ता तथा आदर स्तरअनुसार क्रियाको रूप बदलिन्छ।",
+      pattern: "[कर्ता] + [कर्म] + [क्रिया]",
+      breakdown: [
+        { token: "म", roleEn: "I (Subject)", roleNe: "म (कर्ता)" },
+        { token: "पानी", roleEn: "water (Object)", roleNe: "पानी (कर्म)" },
+        { token: "पिउँछु", roleEn: "drink (Verb)", roleNe: "पिउँछु (क्रिया)" },
+      ],
+      quiz: {
+        questionEn: "Where does the verb go in a Nepali sentence?",
+        questionNe: "नेपाली वाक्यमा क्रिया कहाँ राखिन्छ?",
+        options: [
+          { en: "At the end of the sentence", ne: "वाक्यको अन्त्यमा" },
+          { en: "Before the subject", ne: "कर्ताको अगाडि" },
+          { en: "At the start", ne: "सुरुमा" },
+        ],
+        answerIndex: 0,
+      },
+    },
+    {
+      id: "ne-politeness",
+      titleEn: "2. Politeness Levels: तिमी vs तपाईं",
+      titleNe: "२. आदर स्तर: तिमी र तपाईं",
+      explanationEn: "Use तपाईं (tapāīṁ) with elders, teachers, and strangers, paired with polite verb endings like गर्नुहुन्छ / हुनुहुन्छ.",
+      explanationNe: "गुरु, ठूला र अपरिचितसँग 'तपाईं' र 'गर्नुहुन्छ / हुनुहुन्छ' जस्ता आदरार्थी क्रिया प्रयोग गरिन्छ।",
+      pattern: "तपाईं विद्यार्थी हुनुहुन्छ (You are a student, polite)",
+      breakdown: [
+        { token: "तपाईं", roleEn: "You (respectful)", roleNe: "तपाईं (आदरार्थी)" },
+        { token: "विद्यार्थी", roleEn: "student", roleNe: "विद्यार्थी" },
+        { token: "हुनुहुन्छ", roleEn: "are (polite)", roleNe: "हुनुहुन्छ (आदरार्थी)" },
+      ],
+      quiz: {
+        questionEn: "Which pronoun is best for speaking respectfully to a teacher or stranger?",
+        questionNe: "गुरु वा अपरिचितसँग आदरपूर्वक बोल्दा कुन सर्वनाम प्रयोग गरिन्छ?",
+        options: [
+          { en: "तपाईं (tapāīṁ)", ne: "तपाईं" },
+          { en: "तँ (taṁ)", ne: "तँ" },
+          { en: "म (ma)", ne: "म" },
+        ],
+        answerIndex: 0,
+      },
+    },
+  ],
+  listening: {
+    identify: [
+      {
+        id: "ne-l1",
+        audioText: "नमस्ते, तपाईंलाई कस्तो छ?",
+        options: [
+          { en: "Hello, how are you?", ne: "नमस्ते, तपाईंलाई कस्तो छ?" },
+          { en: "Thank you very much", ne: "धेरै धन्यवाद" },
+          { en: "I eat rice", ne: "म भात खान्छु" },
+          { en: "One cup of tea", ne: "एक कप चिया" },
+        ],
+        answerIndex: 0,
+      },
+      {
+        id: "ne-l2",
+        audioText: "सहयोगको लागि धन्यवाद",
+        options: [
+          { en: "Excuse me", ne: "माफ गर्नुहोस्" },
+          { en: "Thank you for your help", ne: "सहयोगको लागि धन्यवाद" },
+          { en: "Good morning", ne: "शुभ प्रभात" },
+          { en: "The sky is blue", ne: "आकाश नीलो छ" },
+        ],
+        answerIndex: 1,
+      },
+      {
+        id: "ne-l3",
+        audioText: "म पानी पिउँछु",
+        options: [
+          { en: "I eat bread", ne: "म रोटी खान्छु" },
+          { en: "I am a student", ne: "म विद्यार्थी हुँ" },
+          { en: "I drink water", ne: "म पानी पिउँछु" },
+          { en: "My mother is kind", ne: "मेरी आमा दयालु हुनुहुन्छ" },
+        ],
+        answerIndex: 2,
+      },
+    ],
+    shadowing: [
+      { id: "ne-s1", text: "नमस्ते, भेटेर खुसी लाग्यो", reading: "Namaste, bheṭera khusī lāgyo", meaningEn: "Hello, nice to meet you", meaningNe: "नमस्ते, भेटेर खुसी लाग्यो" },
+      { id: "ne-s2", text: "म नेपाली सिक्दै छु", reading: "Ma Nepālī sikdai chu", meaningEn: "I am learning Nepali", meaningNe: "म नेपाली सिक्दै छु" },
+      { id: "ne-s3", text: "कृपया एक गिलास पानी दिनुहोस्", reading: "Kripayā ek gilās pānī dinuhos", meaningEn: "Please give me a glass of water", meaningNe: "कृपया एक गिलास पानी दिनुहोस्" },
+    ],
+  },
+  lessons: [
+    ...[
+      ["ne-1", 1, "5", "Introduction to Devanagari Script", "देवनागरी लिपिको परिचय", "Devanagari", "देवनागरी", "overview", "Nepali is written in Devanagari from left to right with a horizontal headline (डिको) joining each word.", "नेपाली भाषा देवनागरी लिपिमा बायाँबाट दायाँ माथि डिको तानेर लेखिन्छ।", [{ char: "अ आ इ उ ए ओ", reading: "Vowels (स्वर)", meaningEn: "Pure vowel sounds", meaningNe: "शुद्ध स्वर ध्वनि" }]],
+      ["ne-2", 2, "8", "Devanagari Vowels (अ–औ)", "देवनागरी स्वर वर्ण (अ–औ)", "Vowels", "स्वर वर्ण", "alphabet", "Learn the core vowel sounds अ, आ, इ, ई, उ, ऊ, ए, ऐ, ओ, औ.", "अ देखि औ सम्मका मुख्य स्वर वर्णहरूको उच्चारण र लेखन सिक्नुहोस्।", [{ char: "अ / आ / इ", reading: "a / ā / i", meaningEn: "First three vowels", meaningNe: "पहिला तीन स्वर" }]],
+      ["ne-3", 3, "9", "Core Consonants (क–म)", "मुख्य व्यञ्जन वर्ण (क–म)", "Consonants", "व्यञ्जन", "alphabet", "Distinguish unaspirated (क, ग) and aspirated (ख, घ) consonants clearly.", "क/ख र ग/घ बीचको स्पष्ट उच्चारण भिन्नता अभ्यास गर्नुहोस्।", [{ char: "क ख ग घ", reading: "ka kha ga gha", meaningEn: "Velar consonants", meaningNe: "कण्ठ्य व्यञ्जन" }]],
+      ["ne-4", 4, "8", "Devanagari Stroke Writing Practice", "देवनागरी लेखन अभ्यास", "Writing", "लेखन", "writing", "Draw clean curves and finish each letter with a crisp top bar.", "सफा घुमाउरो रेखा र माथिको डिकोसहित अक्षर लेख्ने अभ्यास गर्नुहोस्।", [{ char: "नमस्ते", reading: "Namaste", meaningEn: "Joined under one top bar", meaningNe: "एउटै डिकोमुनि जोडिएको शब्द" }]],
+      ["ne-5", 5, "7", "Polite Greetings & Respectful Phrases", "विनम्र अभिवादन र आदरार्थी वाक्य", "Greetings", "अभिवादन", "vocabulary", "Greet warmly with नमस्ते, धन्यवाद, and माफ गर्नुहोस्.", "नमस्ते, धन्यवाद र माफ गर्नुहोस् प्रयोग गरेर विनम्र अभिवादन गर्नुहोस्।", [{ char: "नमस्ते", reading: "Namaste", meaningEn: "Hello / Respectful greeting", meaningNe: "आदरपूर्ण अभिवादन" }]],
+      ["ne-6", 6, "9", "Food, Drinks & Family Vocabulary", "खाना, पेय र परिवार शब्दावली", "Food & Family", "खाना र परिवार", "vocabulary", "Learn पानी, भात, चिया, आमा, and बुबा.", "पानी, भात, चिया, आमा र बुबा जस्ता दैनिक शब्द सिक्नुहोस्।", [{ char: "पानी / चिया", reading: "pānī / chiyā", meaningEn: "Water / Tea", meaningNe: "पानी / चिया" }]],
+      ["ne-7", 7, "8", "Vowel Signs (मात्रा अभ्यास)", "मात्रा अभ्यास (ा, ि, ु, े, ो)", "Matras", "मात्रा", "alphabet", "Combine क with मात्रा signs to read का, कि, कु, के, को.", "क मा मात्रा जोडेर का, कि, कु, के, को पढ्ने अभ्यास गर्नुहोस्।", [{ char: "का कि कु", reading: "kā ki ku", meaningEn: "Consonant + vowel signs", meaningNe: "व्यञ्जन + मात्रा" }]],
+      ["ne-8", 8, "8", "Colors & Everyday Adjectives", "रङ र दैनिक विशेषण", "Colors", "रङ", "vocabulary", "Describe objects using रातो (red), नीलो (blue), राम्रो (good).", "रातो, नीलो, राम्रो जस्ता शब्दले वस्तुको वर्णन गर्नुहोस्।", [{ char: "रातो / नीलो", reading: "rāto / nīlo", meaningEn: "Red / Blue", meaningNe: "रातो / नीलो" }]],
+      ["ne-9", 9, "7", "Nepali Numbers (१–१०)", "नेपाली सङ्ख्या (१–१०)", "Numbers", "सङ्ख्या", "vocabulary", "Count smoothly from एक (1) to दस (10).", "एक (१) देखि दस (१०) सम्म सहजै गन्नुहोस्।", [{ char: "एक, दुई, तीन", reading: "1, 2, 3", meaningEn: "Counting 1–3", meaningNe: "१, २, ३ गन्ती" }]],
+      ["ne-10", 10, "10", "SOV Sentence Construction", "SOV वाक्य निर्माण", "Sentence Structure", "वाक्य संरचना", "grammar", "Place the verb at the end: म पानी पिउँछु (I water drink).", "वाक्यको अन्त्यमा क्रिया राख्नुहोस्: म पानी पिउँछु।", [{ char: "म पानी पिउँछु", reading: "Ma pānī piũchu", meaningEn: "I drink water", meaningNe: "म पानी पिउँछु" }]],
+      ["ne-11", 11, "9", "Pronouns & Respectful Forms (म, तिमी, तपाईं)", "सर्वनाम र आदर (म, तिमी, तपाईं)", "Pronouns", "सर्वनाम", "grammar", "Choose the right pronoun and matching verb ending.", "सन्दर्भअनुसार सही सर्वनाम र क्रिया छान्नुहोस्।", [{ char: "तपाईं हुनुहुन्छ", reading: "Tapāīṁ hunuhuncha", meaningEn: "You are (respectful)", meaningNe: "आदरार्थी रूप" }]],
+      ["ne-12", 12, "10", "Asking Questions (के, कहाँ, कति)", "प्रश्न सोध्ने तरिका (के, कहाँ, कति)", "Questions", "प्रश्नहरू", "grammar", "Ask के (what), कहाँ (where), and कति (how much/many).", "के, कहाँ र कति प्रयोग गरेर दैनिक प्रश्न सोध्नुहोस्।", [{ char: "कहाँ छ?", reading: "Kahā̃ cha?", meaningEn: "Where is it?", meaningNe: "स्थान सोध्ने प्रश्न" }]],
+      ["ne-13", 13, "12", "Simple First Conversations", "सरल पहिलो कुराकानी", "Conversation", "कुराकानी", "conversation", "Hold a polite everyday Nepali conversation!", "नेपालीमा विनम्र दैनिक कुराकानी अभ्यास गर्नुहोस्!", [{ char: "तपाईंलाई कस्तो छ?", reading: "Tapāīṁlāī kasto cha?", meaningEn: "How are you?", meaningNe: "कुशलक्षेम प्रश्न" }]],
+    ].map(([id, number, duration, titleEn, titleNe, tagEn, tagNe, type, explanationEn, explanationNe, items]) => ({
+      id, number, duration, titleEn, titleNe, tagEn, tagNe, type, explanationEn, explanationNe, items,
+      quiz: [
+        { qEn: `In "${titleEn}", what does "${items[0].char}" represent?`, qNe: `"${titleNe}" मा "${items[0].char}" ले के जनाउँछ?`, optsEn: [items[0].meaningEn, "English alphabet", "Spanish accent"], optsNe: [items[0].meaningNe, "अङ्ग्रेजी अक्षर", "स्पेनिस चिन्ह"], ans: 0, expEn: `${items[0].char} (${items[0].reading}) represents ${items[0].meaningEn}.`, expNe: `${items[0].char} (${items[0].reading}) ले ${items[0].meaningNe} जनाउँछ।` },
+        { qEn: "Which script is Nepali written in?", qNe: "नेपाली भाषा कुन लिपिमा लेखिन्छ?", optsEn: ["Devanagari", "Hangul", "Hiragana"], optsNe: ["देवनागरी", "हाङ्गुल", "हिरागाना"], ans: 0, expEn: "Nepali uses the Devanagari script.", expNe: "नेपाली देवनागरी लिपिमा लेखिन्छ।" },
+        { qEn: "Where does the verb sit in a Nepali sentence?", qNe: "नेपाली वाक्यमा क्रिया कहाँ बस्छ?", optsEn: ["At the end", "At the beginning", "Before the subject"], optsNe: ["अन्त्यमा", "सुरुमा", "कर्ताको अगाडि"], ans: 0, expEn: "Nepali follows Subject + Object + Verb order.", expNe: "नेपाली वाक्य कर्ता + कर्म + क्रिया क्रममा हुन्छ।" },
+        { qEn: "Which word means 'Water' in Nepali?", qNe: "नेपालीमा 'Water' लाई के भनिन्छ?", optsEn: ["पानी (pānī)", "चिया (chiyā)", "रोटी (roṭī)"], optsNe: ["पानी", "चिया", "रोटी"], ans: 0, expEn: "पानी (pānī) means water.", expNe: "पानी को अर्थ Water हो।" },
+      ],
+    })),
+  ],
+};
