@@ -63,3 +63,10 @@ datasets/raw/
 
 # Vite generated cache
 **/.vite/
+
+# Local development review artifacts
+/backend_integration_review.txt
+/backend_review_report.txt
+/backend_test_and_prompt_review.txt
+/frontend_review_report.txt
+/scripts/finalize_retro_deliverables.py
