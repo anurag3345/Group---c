@@ -28,8 +28,7 @@ export const authApi = {
   login: (data) => api.post("/auth/login", data),
   demo: () => api.post("/auth/demo"),
   me: () => api.get("/auth/me"),
-  updateMe: (data) => api.put("/auth/me", data),
-  google: (credential) => api.post("/auth/google", { credential })
+  updateMe: (data) => api.put("/auth/me", data)
 };
 export const profileApi = { get: () => api.get("/profile/learning"), save: (data) => api.put("/profile/learning", data) };
 export const learningApi = {
