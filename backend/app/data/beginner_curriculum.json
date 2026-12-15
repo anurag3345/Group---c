@@ -1,0 +1,1874 @@
+{
+  "en": {
+    "language": "English",
+    "native_name": "English",
+    "level": "A0 – Absolute Beginner",
+    "description": "Start with the English alphabet, sounds, everyday words and your first sentences.",
+    "units": [
+      {
+        "id": "alphabet",
+        "title": "Alphabet & sounds",
+        "lessons": [
+          {
+            "id": "en-letters",
+            "title": "The 26 letters",
+            "type": "alphabet",
+            "explanation": "English uses 26 letters. Each letter has a name and can represent one or more sounds. Learn uppercase and lowercase forms first.",
+            "items": [
+              {
+                "character": "A a",
+                "reading": "ay",
+                "meaning": "first letter"
+              },
+              {
+                "character": "B b",
+                "reading": "bee",
+                "meaning": "letter B"
+              },
+              {
+                "character": "C c",
+                "reading": "see",
+                "meaning": "letter C"
+              },
+              {
+                "character": "D d",
+                "reading": "dee",
+                "meaning": "letter D"
+              },
+              {
+                "character": "E e",
+                "reading": "ee",
+                "meaning": "letter E"
+              },
+              {
+                "character": "F f",
+                "reading": "ef",
+                "meaning": "letter F"
+              },
+              {
+                "character": "G g",
+                "reading": "jee",
+                "meaning": "letter G"
+              },
+              {
+                "character": "H h",
+                "reading": "aych",
+                "meaning": "letter H"
+              },
+              {
+                "character": "I i",
+                "reading": "eye",
+                "meaning": "letter I"
+              },
+              {
+                "character": "J j",
+                "reading": "jay",
+                "meaning": "letter J"
+              },
+              {
+                "character": "K k",
+                "reading": "kay",
+                "meaning": "letter K"
+              },
+              {
+                "character": "L l",
+                "reading": "el",
+                "meaning": "letter L"
+              },
+              {
+                "character": "M m",
+                "reading": "em",
+                "meaning": "letter M"
+              },
+              {
+                "character": "N n",
+                "reading": "en",
+                "meaning": "letter N"
+              },
+              {
+                "character": "O o",
+                "reading": "oh",
+                "meaning": "letter O"
+              },
+              {
+                "character": "P p",
+                "reading": "pee",
+                "meaning": "letter P"
+              },
+              {
+                "character": "Q q",
+                "reading": "cue",
+                "meaning": "letter Q"
+              },
+              {
+                "character": "R r",
+                "reading": "ar",
+                "meaning": "letter R"
+              },
+              {
+                "character": "S s",
+                "reading": "ess",
+                "meaning": "letter S"
+              },
+              {
+                "character": "T t",
+                "reading": "tee",
+                "meaning": "letter T"
+              },
+              {
+                "character": "U u",
+                "reading": "you",
+                "meaning": "letter U"
+              },
+              {
+                "character": "V v",
+                "reading": "vee",
+                "meaning": "letter V"
+              },
+              {
+                "character": "W w",
+                "reading": "double-you",
+                "meaning": "letter W"
+              },
+              {
+                "character": "X x",
+                "reading": "eks",
+                "meaning": "letter X"
+              },
+              {
+                "character": "Y y",
+                "reading": "why",
+                "meaning": "letter Y"
+              },
+              {
+                "character": "Z z",
+                "reading": "zee / zed",
+                "meaning": "letter Z"
+              }
+            ]
+          },
+          {
+            "id": "vowels",
+            "title": "Vowels and consonants",
+            "type": "concept",
+            "explanation": "The five main vowel letters are A, E, I, O and U. The other 21 letters are consonants. Letter sounds can change between words, so learn them with examples.",
+            "items": [
+              {
+                "character": "A",
+                "reading": "/æ/ in cat",
+                "meaning": "vowel"
+              },
+              {
+                "character": "E",
+                "reading": "/ɛ/ in bed",
+                "meaning": "vowel"
+              },
+              {
+                "character": "I",
+                "reading": "/ɪ/ in sit",
+                "meaning": "vowel"
+              },
+              {
+                "character": "O",
+                "reading": "/ɒ/ in hot (many accents)",
+                "meaning": "vowel"
+              },
+              {
+                "character": "U",
+                "reading": "/ʌ/ in cup",
+                "meaning": "vowel"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "first-words",
+        "title": "First words & meanings",
+        "lessons": [
+          {
+            "id": "en-greetings",
+            "title": "Greetings and polite words",
+            "type": "vocabulary",
+            "explanation": "Use these words to greet people and be polite.",
+            "items": [
+              {
+                "character": "Hello",
+                "reading": "heh-LOH",
+                "meaning": "a greeting"
+              },
+              {
+                "character": "Goodbye",
+                "reading": "good-BYE",
+                "meaning": "used when leaving"
+              },
+              {
+                "character": "Please",
+                "reading": "pleez",
+                "meaning": "polite request word"
+              },
+              {
+                "character": "Thank you",
+                "reading": "THANK yoo",
+                "meaning": "showing gratitude"
+              },
+              {
+                "character": "Sorry",
+                "reading": "SOR-ee",
+                "meaning": "apology"
+              }
+            ]
+          },
+          {
+            "id": "en-nouns",
+            "title": "Everyday things",
+            "type": "vocabulary",
+            "explanation": "A noun names a person, place, thing or idea.",
+            "items": [
+              {
+                "character": "book",
+                "reading": "buk",
+                "meaning": "a set of written pages"
+              },
+              {
+                "character": "water",
+                "reading": "WAW-ter",
+                "meaning": "the liquid we drink"
+              },
+              {
+                "character": "house",
+                "reading": "hows",
+                "meaning": "a place where people live"
+              },
+              {
+                "character": "friend",
+                "reading": "frend",
+                "meaning": "a person you like and trust"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "grammar",
+        "title": "First grammar",
+        "lessons": [
+          {
+            "id": "en-order",
+            "title": "A simple sentence",
+            "type": "grammar",
+            "explanation": "A basic English sentence often follows Subject + Verb + Object. Example: I read a book. ‘I’ is the subject, ‘read’ is the verb, and ‘a book’ is the object.",
+            "items": [
+              {
+                "character": "I am a student.",
+                "reading": "Subject + be + noun",
+                "meaning": "मैं एक विद्यार्थी हूँ / I am a student."
+              },
+              {
+                "character": "You are kind.",
+                "reading": "You + are + adjective",
+                "meaning": "तुम दयालु हो / You are kind."
+              }
+            ]
+          },
+          {
+            "id": "en-articles",
+            "title": "A and an",
+            "type": "grammar",
+            "explanation": "Use ‘a’ before a consonant sound (a book) and ‘an’ before a vowel sound (an apple). The choice depends on sound, not simply spelling.",
+            "items": [
+              {
+                "character": "a book",
+                "reading": "uh book",
+                "meaning": "one book"
+              },
+              {
+                "character": "an apple",
+                "reading": "uhn AP-uhl",
+                "meaning": "one apple"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "name": "British Council – Beginner English",
+        "url": "https://www.britishcouncil.org/english/adults/beginner-english"
+      }
+    ]
+  },
+  "ja": {
+    "language": "Japanese",
+    "native_name": "日本語",
+    "level": "A0 – Absolute Beginner",
+    "description": "Learn Hiragana and Katakana before moving into beginner Kanji, vocabulary and grammar.",
+    "units": [
+      {
+        "id": "hiragana",
+        "title": "1. Hiragana (ひらがな)",
+        "lessons": [
+          {
+            "id": "ja-hiragana-basic",
+            "title": "Basic Hiragana – 46 characters",
+            "type": "alphabet",
+            "explanation": "Hiragana is used for native Japanese words, grammatical endings and particles. Learn the sound of each character. The rows are vowel, K, S, T, N, H, M, Y, R and W rows, plus ん.",
+            "items": [
+              {
+                "character": "あ",
+                "reading": "a",
+                "meaning": "あめ (ame) – rain"
+              },
+              {
+                "character": "い",
+                "reading": "i",
+                "meaning": "いぬ (inu) – dog"
+              },
+              {
+                "character": "う",
+                "reading": "u",
+                "meaning": "うみ (umi) – sea"
+              },
+              {
+                "character": "え",
+                "reading": "e",
+                "meaning": "えき (eki) – station"
+              },
+              {
+                "character": "お",
+                "reading": "o",
+                "meaning": "おに (oni) – ogre"
+              },
+              {
+                "character": "か",
+                "reading": "ka",
+                "meaning": "かさ (kasa) – umbrella"
+              },
+              {
+                "character": "き",
+                "reading": "ki",
+                "meaning": "き (ki) – tree"
+              },
+              {
+                "character": "く",
+                "reading": "ku",
+                "meaning": "くつ (kutsu) – shoes"
+              },
+              {
+                "character": "け",
+                "reading": "ke",
+                "meaning": "けさ (kesa) – this morning"
+              },
+              {
+                "character": "こ",
+                "reading": "ko",
+                "meaning": "こえ (koe) – voice"
+              },
+              {
+                "character": "さ",
+                "reading": "sa",
+                "meaning": "さかな (sakana) – fish"
+              },
+              {
+                "character": "し",
+                "reading": "shi",
+                "meaning": "しお (shio) – salt"
+              },
+              {
+                "character": "す",
+                "reading": "su",
+                "meaning": "すし (sushi) – sushi"
+              },
+              {
+                "character": "せ",
+                "reading": "se",
+                "meaning": "せかい (sekai) – world"
+              },
+              {
+                "character": "そ",
+                "reading": "so",
+                "meaning": "そら (sora) – sky"
+              },
+              {
+                "character": "た",
+                "reading": "ta",
+                "meaning": "たこ (tako) – octopus"
+              },
+              {
+                "character": "ち",
+                "reading": "chi",
+                "meaning": "ちず (chizu) – map"
+              },
+              {
+                "character": "つ",
+                "reading": "tsu",
+                "meaning": "つき (tsuki) – moon"
+              },
+              {
+                "character": "て",
+                "reading": "te",
+                "meaning": "て (te) – hand"
+              },
+              {
+                "character": "と",
+                "reading": "to",
+                "meaning": "とり (tori) – bird"
+              },
+              {
+                "character": "な",
+                "reading": "na",
+                "meaning": "なつ (natsu) – summer"
+              },
+              {
+                "character": "に",
+                "reading": "ni",
+                "meaning": "にく (niku) – meat"
+              },
+              {
+                "character": "ぬ",
+                "reading": "nu",
+                "meaning": "ぬの (nuno) – cloth"
+              },
+              {
+                "character": "ね",
+                "reading": "ne",
+                "meaning": "ねこ (neko) – cat"
+              },
+              {
+                "character": "の",
+                "reading": "no",
+                "meaning": "のみもの (nomimono) – drink"
+              },
+              {
+                "character": "は",
+                "reading": "ha",
+                "meaning": "はな (hana) – flower"
+              },
+              {
+                "character": "ひ",
+                "reading": "hi",
+                "meaning": "ひ (hi) – fire / day"
+              },
+              {
+                "character": "ふ",
+                "reading": "fu",
+                "meaning": "ふね (fune) – boat"
+              },
+              {
+                "character": "へ",
+                "reading": "he",
+                "meaning": "へや (heya) – room"
+              },
+              {
+                "character": "ほ",
+                "reading": "ho",
+                "meaning": "ほし (hoshi) – star"
+              },
+              {
+                "character": "ま",
+                "reading": "ma",
+                "meaning": "まち (machi) – town"
+              },
+              {
+                "character": "み",
+                "reading": "mi",
+                "meaning": "みず (mizu) – water"
+              },
+              {
+                "character": "む",
+                "reading": "mu",
+                "meaning": "むし (mushi) – insect"
+              },
+              {
+                "character": "め",
+                "reading": "me",
+                "meaning": "め (me) – eye"
+              },
+              {
+                "character": "も",
+                "reading": "mo",
+                "meaning": "もも (momo) – peach"
+              },
+              {
+                "character": "や",
+                "reading": "ya",
+                "meaning": "やま (yama) – mountain"
+              },
+              {
+                "character": "ゆ",
+                "reading": "yu",
+                "meaning": "ゆき (yuki) – snow"
+              },
+              {
+                "character": "よ",
+                "reading": "yo",
+                "meaning": "よる (yoru) – night"
+              },
+              {
+                "character": "ら",
+                "reading": "ra",
+                "meaning": "らいねん (rainen) – next year"
+              },
+              {
+                "character": "り",
+                "reading": "ri",
+                "meaning": "りんご (ringo) – apple"
+              },
+              {
+                "character": "る",
+                "reading": "ru",
+                "meaning": "るす (rusu) – absence"
+              },
+              {
+                "character": "れ",
+                "reading": "re",
+                "meaning": "れい (rei) – example"
+              },
+              {
+                "character": "ろ",
+                "reading": "ro",
+                "meaning": "ろく (roku) – six"
+              },
+              {
+                "character": "わ",
+                "reading": "wa",
+                "meaning": "わたし (watashi) – I"
+              },
+              {
+                "character": "を",
+                "reading": "o (particle)",
+                "meaning": "object-marking particle (written を)"
+              },
+              {
+                "character": "ん",
+                "reading": "n",
+                "meaning": "ん is a standalone nasal sound"
+              }
+            ]
+          },
+          {
+            "id": "ja-hiragana-voiced",
+            "title": "Dakuten, handakuten and combined sounds",
+            "type": "alphabet",
+            "explanation": "Two small marks ゛(dakuten) change sounds: か→が, さ→ざ, た→だ, は→ば. A small circle ゜(handakuten) changes は-row sounds to ぱ. Small ゃ, ゅ, ょ combine with i-row kana: きゃ (kya), しゅ (shu), ちょ (cho). A small っ doubles the following consonant.",
+            "items": [
+              {
+                "character": "が / ざ / だ / ば / ぱ",
+                "reading": "ga / za / da / ba / pa",
+                "meaning": "voiced and semi-voiced sounds"
+              },
+              {
+                "character": "きゃ / しゅ / ちょ",
+                "reading": "kya / shu / cho",
+                "meaning": "contracted sounds"
+              },
+              {
+                "character": "がっこう",
+                "reading": "gakkou",
+                "meaning": "school"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "katakana",
+        "title": "2. Katakana (カタカナ)",
+        "lessons": [
+          {
+            "id": "ja-katakana-basic",
+            "title": "Basic Katakana – 46 characters",
+            "type": "alphabet",
+            "explanation": "Katakana represents the same basic sounds as Hiragana. It is commonly used for loanwords, foreign names, sound effects and emphasis.",
+            "items": [
+              {
+                "character": "ア",
+                "reading": "a",
+                "meaning": "アニメ (anime) – animation"
+              },
+              {
+                "character": "イ",
+                "reading": "i",
+                "meaning": "インク (inku) – ink"
+              },
+              {
+                "character": "ウ",
+                "reading": "u",
+                "meaning": "ウール (uuru) – wool"
+              },
+              {
+                "character": "エ",
+                "reading": "e",
+                "meaning": "エア (ea) – air"
+              },
+              {
+                "character": "オ",
+                "reading": "o",
+                "meaning": "オレンジ (orenji) – orange"
+              },
+              {
+                "character": "カ",
+                "reading": "ka",
+                "meaning": "カメラ (kamera) – camera"
+              },
+              {
+                "character": "キ",
+                "reading": "ki",
+                "meaning": "キロ (kiro) – kilo"
+              },
+              {
+                "character": "ク",
+                "reading": "ku",
+                "meaning": "クラス (kurasu) – class"
+              },
+              {
+                "character": "ケ",
+                "reading": "ke",
+                "meaning": "ケーキ (keeki) – cake"
+              },
+              {
+                "character": "コ",
+                "reading": "ko",
+                "meaning": "コーヒー (koohii) – coffee"
+              },
+              {
+                "character": "サ",
+                "reading": "sa",
+                "meaning": "サラダ (sarada) – salad"
+              },
+              {
+                "character": "シ",
+                "reading": "shi",
+                "meaning": "シャツ (shatsu) – shirt"
+              },
+              {
+                "character": "ス",
+                "reading": "su",
+                "meaning": "スポーツ (supootsu) – sports"
+              },
+              {
+                "character": "セ",
+                "reading": "se",
+                "meaning": "セーター (seetaa) – sweater"
+              },
+              {
+                "character": "ソ",
+                "reading": "so",
+                "meaning": "ソファ (sofa) – sofa"
+              },
+              {
+                "character": "タ",
+                "reading": "ta",
+                "meaning": "タクシー (takushii) – taxi"
+              },
+              {
+                "character": "チ",
+                "reading": "chi",
+                "meaning": "チーズ (chiizu) – cheese"
+              },
+              {
+                "character": "ツ",
+                "reading": "tsu",
+                "meaning": "ツアー (tsuaa) – tour"
+              },
+              {
+                "character": "テ",
+                "reading": "te",
+                "meaning": "テスト (tesuto) – test"
+              },
+              {
+                "character": "ト",
+                "reading": "to",
+                "meaning": "トマト (tomato) – tomato"
+              },
+              {
+                "character": "ナ",
+                "reading": "na",
+                "meaning": "ナイフ (naifu) – knife"
+              },
+              {
+                "character": "ニ",
+                "reading": "ni",
+                "meaning": "ニュース (nyuusu) – news"
+              },
+              {
+                "character": "ヌ",
+                "reading": "nu",
+                "meaning": "ヌードル (nuudoru) – noodle"
+              },
+              {
+                "character": "ネ",
+                "reading": "ne",
+                "meaning": "ネット (netto) – internet"
+              },
+              {
+                "character": "ノ",
+                "reading": "no",
+                "meaning": "ノート (nooto) – notebook"
+              },
+              {
+                "character": "ハ",
+                "reading": "ha",
+                "meaning": "ハム (hamu) – ham"
+              },
+              {
+                "character": "ヒ",
+                "reading": "hi",
+                "meaning": "ヒント (hinto) – hint"
+              },
+              {
+                "character": "フ",
+                "reading": "fu",
+                "meaning": "フォーク (fooku) – fork"
+              },
+              {
+                "character": "ヘ",
+                "reading": "he",
+                "meaning": "ヘルプ (herupu) – help"
+              },
+              {
+                "character": "ホ",
+                "reading": "ho",
+                "meaning": "ホテル (hoteru) – hotel"
+              },
+              {
+                "character": "マ",
+                "reading": "ma",
+                "meaning": "マイク (maiku) – microphone"
+              },
+              {
+                "character": "ミ",
+                "reading": "mi",
+                "meaning": "ミルク (miruku) – milk"
+              },
+              {
+                "character": "ム",
+                "reading": "mu",
+                "meaning": "ムード (muudo) – mood"
+              },
+              {
+                "character": "メ",
+                "reading": "me",
+                "meaning": "メール (meeru) – email"
+              },
+              {
+                "character": "モ",
+                "reading": "mo",
+                "meaning": "モデル (moderu) – model"
+              },
+              {
+                "character": "ヤ",
+                "reading": "ya",
+                "meaning": "ヤード (yaado) – yard"
+              },
+              {
+                "character": "ユ",
+                "reading": "yu",
+                "meaning": "ユーロ (yuuro) – euro"
+              },
+              {
+                "character": "ヨ",
+                "reading": "yo",
+                "meaning": "ヨガ (yoga) – yoga"
+              },
+              {
+                "character": "ラ",
+                "reading": "ra",
+                "meaning": "ラジオ (rajio) – radio"
+              },
+              {
+                "character": "リ",
+                "reading": "ri",
+                "meaning": "リスト (risuto) – list"
+              },
+              {
+                "character": "ル",
+                "reading": "ru",
+                "meaning": "ルール (ruuru) – rule"
+              },
+              {
+                "character": "レ",
+                "reading": "re",
+                "meaning": "レモン (remon) – lemon"
+              },
+              {
+                "character": "ロ",
+                "reading": "ro",
+                "meaning": "ロボット (robotto) – robot"
+              },
+              {
+                "character": "ワ",
+                "reading": "wa",
+                "meaning": "ワイン (wain) – wine"
+              },
+              {
+                "character": "ヲ",
+                "reading": "o (rare particle)",
+                "meaning": "mostly appears in older or stylized text"
+              },
+              {
+                "character": "ン",
+                "reading": "n",
+                "meaning": "final nasal sound"
+              }
+            ]
+          },
+          {
+            "id": "ja-katakana-long",
+            "title": "Long vowels and small ッ",
+            "type": "concept",
+            "explanation": "The long-vowel mark ー lengthens a sound in katakana (コーヒー, koohii). Small ッ indicates a brief pause and doubled consonant (ベッド, beddo).",
+            "items": [
+              {
+                "character": "スーパー",
+                "reading": "suupaa",
+                "meaning": "supermarket"
+              },
+              {
+                "character": "ベッド",
+                "reading": "beddo",
+                "meaning": "bed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kanji",
+        "title": "3. Kanji (漢字)",
+        "lessons": [
+          {
+            "id": "ja-kanji-starter",
+            "title": "First 15 beginner Kanji",
+            "type": "kanji",
+            "explanation": "Kanji are characters that carry meaning. A kanji can have more than one reading; readings change with the word. Learn meaning and common vocabulary together rather than memorising one reading in isolation. Stroke order should be practised using a dedicated stroke-order viewer.",
+            "items": [
+              {
+                "character": "一",
+                "reading": "いち (ichi), ひと (hito)",
+                "meaning": "one; 一つ (hitotsu) – one thing",
+                "stroke_count": 1,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/04e00.svg"
+              },
+              {
+                "character": "二",
+                "reading": "に (ni), ふた (futa)",
+                "meaning": "two; 二人 (futari) – two people",
+                "stroke_count": 2,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/04e8c.svg"
+              },
+              {
+                "character": "三",
+                "reading": "さん (san), み (mi)",
+                "meaning": "three; 三月 (sangatsu) – March",
+                "stroke_count": 3,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/04e09.svg"
+              },
+              {
+                "character": "人",
+                "reading": "じん (jin), にん (nin), ひと (hito)",
+                "meaning": "person; 人 (hito) – person",
+                "stroke_count": 2,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/04eba.svg"
+              },
+              {
+                "character": "日",
+                "reading": "にち (nichi), じつ (jitsu), ひ (hi), か (ka)",
+                "meaning": "sun, day; 日本 (Nihon) – Japan",
+                "stroke_count": 4,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/065e5.svg"
+              },
+              {
+                "character": "月",
+                "reading": "げつ (getsu), がつ (gatsu), つき (tsuki)",
+                "meaning": "moon, month; 月曜日 (getsuyoubi) – Monday",
+                "stroke_count": 4,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/06708.svg"
+              },
+              {
+                "character": "火",
+                "reading": "か (ka), ひ (hi)",
+                "meaning": "fire; 火山 (kazan) – volcano",
+                "stroke_count": 4,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/0706b.svg"
+              },
+              {
+                "character": "水",
+                "reading": "すい (sui), みず (mizu)",
+                "meaning": "water; 水曜日 (suiyoubi) – Wednesday",
+                "stroke_count": 4,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/06c34.svg"
+              },
+              {
+                "character": "木",
+                "reading": "もく (moku), き (ki)",
+                "meaning": "tree, wood; 木曜日 (mokuyoubi) – Thursday",
+                "stroke_count": 4,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/06728.svg"
+              },
+              {
+                "character": "金",
+                "reading": "きん (kin), かね (kane)",
+                "meaning": "gold, money; 金曜日 (kinyoubi) – Friday",
+                "stroke_count": 8,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/091d1.svg"
+              },
+              {
+                "character": "土",
+                "reading": "ど (do), つち (tsuchi)",
+                "meaning": "earth, soil; 土曜日 (doyoubi) – Saturday",
+                "stroke_count": 3,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/0571f.svg"
+              },
+              {
+                "character": "山",
+                "reading": "さん (san), やま (yama)",
+                "meaning": "mountain; 富士山 (Fujisan) – Mount Fuji",
+                "stroke_count": 3,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/05c71.svg"
+              },
+              {
+                "character": "川",
+                "reading": "せん (sen), かわ (kawa)",
+                "meaning": "river; 川 (kawa) – river",
+                "stroke_count": 3,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/05ddd.svg"
+              },
+              {
+                "character": "口",
+                "reading": "こう (kou), くち (kuchi)",
+                "meaning": "mouth; 入口 (iriguchi) – entrance",
+                "stroke_count": 3,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/053e3.svg"
+              },
+              {
+                "character": "大",
+                "reading": "だい (dai), おお (oo)",
+                "meaning": "big; 大学 (daigaku) – university",
+                "stroke_count": 3,
+                "stroke_order_url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/05927.svg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vocabulary",
+        "title": "4. First words",
+        "lessons": [
+          {
+            "id": "ja-greetings",
+            "title": "Greetings",
+            "type": "vocabulary",
+            "explanation": "These are common expressions. Japanese politeness depends on context; start with these standard forms.",
+            "items": [
+              {
+                "character": "こんにちは",
+                "reading": "konnichiwa",
+                "meaning": "hello / good afternoon"
+              },
+              {
+                "character": "おはようございます",
+                "reading": "ohayou gozaimasu",
+                "meaning": "good morning (polite)"
+              },
+              {
+                "character": "ありがとう",
+                "reading": "arigatou",
+                "meaning": "thank you (casual)"
+              },
+              {
+                "character": "ありがとうございます",
+                "reading": "arigatou gozaimasu",
+                "meaning": "thank you (polite)"
+              },
+              {
+                "character": "すみません",
+                "reading": "sumimasen",
+                "meaning": "excuse me / sorry"
+              }
+            ]
+          },
+          {
+            "id": "ja-nouns",
+            "title": "Useful nouns",
+            "type": "vocabulary",
+            "explanation": "Start recognising common words in kana and kanji. Romaji is a temporary reading aid, not a replacement for Japanese scripts.",
+            "items": [
+              {
+                "character": "水",
+                "reading": "みず (mizu)",
+                "meaning": "water"
+              },
+              {
+                "character": "猫",
+                "reading": "ねこ (neko)",
+                "meaning": "cat"
+              },
+              {
+                "character": "本",
+                "reading": "ほん (hon)",
+                "meaning": "book"
+              },
+              {
+                "character": "学校",
+                "reading": "がっこう (gakkou)",
+                "meaning": "school"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "grammar",
+        "title": "5. First grammar",
+        "lessons": [
+          {
+            "id": "ja-copula",
+            "title": "A は B です",
+            "type": "grammar",
+            "explanation": "A basic polite sentence is A は B です (A wa B desu), meaning ‘A is B’. は is the topic particle and is pronounced ‘wa’ when used as a particle. Example: わたしは学生です。 (Watashi wa gakusei desu.) – I am a student.",
+            "items": [
+              {
+                "character": "わたしは学生です。",
+                "reading": "Watashi wa gakusei desu.",
+                "meaning": "I am a student."
+              },
+              {
+                "character": "これは本です。",
+                "reading": "Kore wa hon desu.",
+                "meaning": "This is a book."
+              }
+            ]
+          },
+          {
+            "id": "ja-particles",
+            "title": "Particles は and の",
+            "type": "grammar",
+            "explanation": "は marks the topic of a sentence. の links nouns and often shows possession or association: わたしの本 (watashi no hon) means ‘my book’.",
+            "items": [
+              {
+                "character": "わたしの本",
+                "reading": "watashi no hon",
+                "meaning": "my book"
+              },
+              {
+                "character": "日本語の本",
+                "reading": "nihongo no hon",
+                "meaning": "a Japanese-language book"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "name": "Open Japanese Language Data (CC BY-SA 4.0; verify component licences and review status)",
+        "url": "https://github.com/jkindrix/japanese-language-data"
+      },
+      {
+        "name": "KanjiVG stroke-order data (CC BY-SA 3.0)",
+        "url": "https://kanjivg.tagaini.net/"
+      }
+    ]
+  },
+  "ko": {
+    "language": "Korean",
+    "native_name": "한국어",
+    "level": "A0 – Absolute Beginner",
+    "description": "Start with Hangul consonants, vowels and syllable blocks, then learn first words and grammar.",
+    "units": [
+      {
+        "id": "hangul",
+        "title": "1. Hangul alphabet",
+        "lessons": [
+          {
+            "id": "ko-vowels",
+            "title": "Basic vowels",
+            "type": "alphabet",
+            "explanation": "Hangul letters combine into syllable blocks. Begin with these basic vowels and practise their sounds. Romanisation is an aid; listening practice is important.",
+            "items": [
+              {
+                "character": "ㅏ",
+                "reading": "a",
+                "meaning": "as in an open ‘ah’ sound"
+              },
+              {
+                "character": "ㅓ",
+                "reading": "eo",
+                "meaning": "an ‘uh/aw’-like sound"
+              },
+              {
+                "character": "ㅗ",
+                "reading": "o",
+                "meaning": "rounded o"
+              },
+              {
+                "character": "ㅜ",
+                "reading": "u",
+                "meaning": "oo sound"
+              },
+              {
+                "character": "ㅡ",
+                "reading": "eu",
+                "meaning": "unrounded central vowel"
+              },
+              {
+                "character": "ㅣ",
+                "reading": "i",
+                "meaning": "ee sound"
+              },
+              {
+                "character": "ㅐ",
+                "reading": "ae",
+                "meaning": "ae vowel"
+              },
+              {
+                "character": "ㅔ",
+                "reading": "e",
+                "meaning": "e vowel"
+              },
+              {
+                "character": "ㅑ",
+                "reading": "ya",
+                "meaning": "ya sound"
+              },
+              {
+                "character": "ㅕ",
+                "reading": "yeo",
+                "meaning": "yeo sound"
+              },
+              {
+                "character": "ㅛ",
+                "reading": "yo",
+                "meaning": "yo sound"
+              },
+              {
+                "character": "ㅠ",
+                "reading": "yu",
+                "meaning": "yu sound"
+              }
+            ]
+          },
+          {
+            "id": "ko-consonants",
+            "title": "Basic consonants",
+            "type": "alphabet",
+            "explanation": "Learn the basic consonants. Their exact sound can vary by position and neighbouring sounds.",
+            "items": [
+              {
+                "character": "ㄱ",
+                "reading": "g/k",
+                "meaning": "basic consonant"
+              },
+              {
+                "character": "ㄴ",
+                "reading": "n",
+                "meaning": "basic consonant"
+              },
+              {
+                "character": "ㄷ",
+                "reading": "d/t",
+                "meaning": "basic consonant"
+              },
+              {
+                "character": "ㄹ",
+                "reading": "r/l",
+                "meaning": "basic consonant"
+              },
+              {
+                "character": "ㅁ",
+                "reading": "m",
+                "meaning": "basic consonant"
+              },
+              {
+                "character": "ㅂ",
+                "reading": "b/p",
+                "meaning": "basic consonant"
+              },
+              {
+                "character": "ㅅ",
+                "reading": "s",
+                "meaning": "basic consonant"
+              },
+              {
+                "character": "ㅇ",
+                "reading": "silent/ng",
+                "meaning": "silent at syllable start; ng at end"
+              },
+              {
+                "character": "ㅈ",
+                "reading": "j",
+                "meaning": "basic consonant"
+              },
+              {
+                "character": "ㅊ",
+                "reading": "ch",
+                "meaning": "aspirated ch"
+              },
+              {
+                "character": "ㅋ",
+                "reading": "k",
+                "meaning": "aspirated k"
+              },
+              {
+                "character": "ㅌ",
+                "reading": "t",
+                "meaning": "aspirated t"
+              },
+              {
+                "character": "ㅍ",
+                "reading": "p",
+                "meaning": "aspirated p"
+              },
+              {
+                "character": "ㅎ",
+                "reading": "h",
+                "meaning": "basic consonant"
+              }
+            ]
+          },
+          {
+            "id": "ko-blocks",
+            "title": "Build syllable blocks",
+            "type": "concept",
+            "explanation": "Hangul letters are arranged into square-like syllable blocks. Consonant + vowel: ㄱ + ㅏ = 가 (ga). Some blocks add a final consonant (받침 / batchim): 한 (han).",
+            "items": [
+              {
+                "character": "가",
+                "reading": "ga",
+                "meaning": "ㄱ + ㅏ"
+              },
+              {
+                "character": "나",
+                "reading": "na",
+                "meaning": "ㄴ + ㅏ"
+              },
+              {
+                "character": "한",
+                "reading": "han",
+                "meaning": "ㅎ + ㅏ + ㄴ"
+              },
+              {
+                "character": "한국",
+                "reading": "hanguk",
+                "meaning": "Korea"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vocabulary",
+        "title": "2. First words",
+        "lessons": [
+          {
+            "id": "ko-greetings",
+            "title": "Greetings and polite words",
+            "type": "vocabulary",
+            "explanation": "Start with common polite expressions.",
+            "items": [
+              {
+                "character": "안녕하세요",
+                "reading": "annyeonghaseyo",
+                "meaning": "hello"
+              },
+              {
+                "character": "감사합니다",
+                "reading": "gamsahamnida",
+                "meaning": "thank you"
+              },
+              {
+                "character": "네",
+                "reading": "ne",
+                "meaning": "yes"
+              },
+              {
+                "character": "아니요",
+                "reading": "aniyo",
+                "meaning": "no"
+              },
+              {
+                "character": "죄송합니다",
+                "reading": "joesonghamnida",
+                "meaning": "I am sorry"
+              }
+            ]
+          },
+          {
+            "id": "ko-nouns",
+            "title": "Everyday nouns",
+            "type": "vocabulary",
+            "explanation": "Learn a few useful nouns and read them in Hangul.",
+            "items": [
+              {
+                "character": "물",
+                "reading": "mul",
+                "meaning": "water"
+              },
+              {
+                "character": "책",
+                "reading": "chaek",
+                "meaning": "book"
+              },
+              {
+                "character": "학교",
+                "reading": "hakgyo",
+                "meaning": "school"
+              },
+              {
+                "character": "사람",
+                "reading": "saram",
+                "meaning": "person"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "grammar",
+        "title": "3. First grammar",
+        "lessons": [
+          {
+            "id": "ko-order",
+            "title": "Basic Korean word order",
+            "type": "grammar",
+            "explanation": "A common Korean sentence order is Subject + Object + Verb (SOV). The verb usually comes at the end. Example: 저는 물을 마셔요 (jeoneun mureul masyeoyo) – I drink water.",
+            "items": [
+              {
+                "character": "저는 학생이에요.",
+                "reading": "jeoneun haksaeng-ieyo",
+                "meaning": "I am a student."
+              },
+              {
+                "character": "물을 마셔요.",
+                "reading": "mureul masyeoyo",
+                "meaning": "(I) drink water."
+              }
+            ]
+          },
+          {
+            "id": "ko-particles",
+            "title": "Topic marker 은 / 는",
+            "type": "grammar",
+            "explanation": "은 follows a noun ending in a consonant; 는 follows a noun ending in a vowel. They mark the topic: 저는 (jeoneun), 학생은 (haksaeng-eun).",
+            "items": [
+              {
+                "character": "저는",
+                "reading": "jeo-neun",
+                "meaning": "as for me / I (topic)"
+              },
+              {
+                "character": "학생은",
+                "reading": "haksaeng-eun",
+                "meaning": "as for the student (topic)"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "name": "King Sejong Institute – Introductory Korean",
+        "url": "https://www.iksi.or.kr/lms/crse/crseApply.do?crseNo=119352"
+      },
+      {
+        "name": "Nuri King Sejong Institute – Introductory textbook (non-commercial, no-derivatives terms)",
+        "url": "https://nuri.iksi.or.kr/front/cms/contents/layout2/learningcyber/detail.do?csCmsMastrSeq=15258&language=en"
+      }
+    ]
+  },
+  "es": {
+    "language": "Spanish",
+    "native_name": "Español",
+    "level": "A0 – Absolute Beginner",
+    "description": "Learn the Spanish alphabet, vowel sounds, everyday vocabulary and simple sentence patterns.",
+    "units": [
+      {
+        "id": "alphabet",
+        "title": "1. Alphabet & pronunciation",
+        "lessons": [
+          {
+            "id": "es-vowels",
+            "title": "The five vowel sounds",
+            "type": "alphabet",
+            "explanation": "Spanish has five stable vowel sounds. They are generally shorter and more consistent than English vowel sounds.",
+            "items": [
+              {
+                "character": "A a",
+                "reading": "ah",
+                "meaning": "casa – house"
+              },
+              {
+                "character": "E e",
+                "reading": "eh",
+                "meaning": "mesa – table"
+              },
+              {
+                "character": "I i",
+                "reading": "ee",
+                "meaning": "libro – book (i sound)"
+              },
+              {
+                "character": "O o",
+                "reading": "oh",
+                "meaning": "hola – hello"
+              },
+              {
+                "character": "U u",
+                "reading": "oo",
+                "meaning": "uno – one"
+              }
+            ]
+          },
+          {
+            "id": "es-letters",
+            "title": "Spanish alphabet and special letters",
+            "type": "alphabet",
+            "explanation": "Modern Spanish uses 27 letters, including ñ. Ch and ll are letter combinations, not separate letters in the modern alphabet. Accent marks can show stress or distinguish words.",
+            "items": [
+              {
+                "character": "Ñ ñ",
+                "reading": "enye",
+                "meaning": "niño – child"
+              },
+              {
+                "character": "H h",
+                "reading": "silent in most Spanish words",
+                "meaning": "hola – hello"
+              },
+              {
+                "character": "J j",
+                "reading": "strong h-like sound",
+                "meaning": "jamón – ham"
+              },
+              {
+                "character": "RR rr",
+                "reading": "rolled r",
+                "meaning": "perro – dog"
+              },
+              {
+                "character": "¿ ? / ¡ !",
+                "reading": "opening question/exclamation marks",
+                "meaning": "¿Cómo estás? – How are you?"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vocabulary",
+        "title": "2. First words",
+        "lessons": [
+          {
+            "id": "es-greetings",
+            "title": "Greetings and polite words",
+            "type": "vocabulary",
+            "explanation": "Use these expressions to greet people and show politeness.",
+            "items": [
+              {
+                "character": "Hola",
+                "reading": "OH-lah",
+                "meaning": "hello"
+              },
+              {
+                "character": "Buenos días",
+                "reading": "BWEH-nos DEE-ahs",
+                "meaning": "good morning"
+              },
+              {
+                "character": "Buenas tardes",
+                "reading": "BWEH-nas TAR-des",
+                "meaning": "good afternoon/evening"
+              },
+              {
+                "character": "Por favor",
+                "reading": "por fah-VOR",
+                "meaning": "please"
+              },
+              {
+                "character": "Gracias",
+                "reading": "GRAH-see-ahs",
+                "meaning": "thank you"
+              },
+              {
+                "character": "Adiós",
+                "reading": "ah-DYOS",
+                "meaning": "goodbye"
+              }
+            ]
+          },
+          {
+            "id": "es-nouns",
+            "title": "Useful nouns",
+            "type": "vocabulary",
+            "explanation": "Spanish nouns have grammatical gender, commonly masculine or feminine. Learn each noun with its article where possible.",
+            "items": [
+              {
+                "character": "el libro",
+                "reading": "el LEE-bro",
+                "meaning": "the book (masculine)"
+              },
+              {
+                "character": "la casa",
+                "reading": "lah KAH-sah",
+                "meaning": "the house (feminine)"
+              },
+              {
+                "character": "el agua",
+                "reading": "el AH-gwah",
+                "meaning": "the water (feminine noun with el in singular)"
+              },
+              {
+                "character": "la persona",
+                "reading": "lah per-SOH-nah",
+                "meaning": "the person"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "grammar",
+        "title": "3. First grammar",
+        "lessons": [
+          {
+            "id": "es-ser",
+            "title": "Introducing yourself with ser",
+            "type": "grammar",
+            "explanation": "Use ser for identity and relatively lasting characteristics. Soy estudiante means ‘I am a student’. The subject pronoun yo is often omitted because the verb ending identifies the subject.",
+            "items": [
+              {
+                "character": "Soy estudiante.",
+                "reading": "soy es-tu-DYAN-te",
+                "meaning": "I am a student."
+              },
+              {
+                "character": "Ella es profesora.",
+                "reading": "EH-yah es pro-fe-SOH-rah",
+                "meaning": "She is a teacher."
+              }
+            ]
+          },
+          {
+            "id": "es-articles",
+            "title": "El and la",
+            "type": "grammar",
+            "explanation": "El is the singular masculine definite article and la is the singular feminine definite article. Plurals are los and las.",
+            "items": [
+              {
+                "character": "el chico",
+                "reading": "el CHEE-koh",
+                "meaning": "the boy"
+              },
+              {
+                "character": "la chica",
+                "reading": "lah CHEE-kah",
+                "meaning": "the girl"
+              },
+              {
+                "character": "los libros",
+                "reading": "los LEE-bros",
+                "meaning": "the books"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "name": "Open University OpenLearn – Getting Started with Spanish 1",
+        "url": "https://www.open.edu/openlearn/languages/getting-started-spanish-1/content-section-0"
+      }
+    ]
+  },
+  "ne": {
+    "language": "Nepali",
+    "native_name": "नेपाली",
+    "level": "A0 – Absolute Beginner",
+    "description": "Learn Devanagari letters, vowel signs, everyday words and simple Nepali sentences.",
+    "units": [
+      {
+        "id": "alphabet",
+        "title": "1. Devanagari alphabet",
+        "lessons": [
+          {
+            "id": "ne-vowels",
+            "title": "Independent vowels (स्वर)",
+            "type": "alphabet",
+            "explanation": "Nepali is written in Devanagari. Independent vowels are used when a vowel begins a syllable. Vowel signs combine with consonants to change their inherent vowel.",
+            "items": [
+              {
+                "character": "अ",
+                "reading": "a",
+                "meaning": "अदरक – ginger"
+              },
+              {
+                "character": "आ",
+                "reading": "aa",
+                "meaning": "आमा – mother"
+              },
+              {
+                "character": "इ",
+                "reading": "i",
+                "meaning": "इच्छा – wish"
+              },
+              {
+                "character": "ई",
+                "reading": "ii",
+                "meaning": "ईश्वर – God"
+              },
+              {
+                "character": "उ",
+                "reading": "u",
+                "meaning": "उखु – sugarcane"
+              },
+              {
+                "character": "ऊ",
+                "reading": "uu",
+                "meaning": "ऊन – wool"
+              },
+              {
+                "character": "ए",
+                "reading": "e",
+                "meaning": "एक – one"
+              },
+              {
+                "character": "ऐ",
+                "reading": "ai",
+                "meaning": "ऐना – mirror"
+              },
+              {
+                "character": "ओ",
+                "reading": "o",
+                "meaning": "ओठ – lip"
+              },
+              {
+                "character": "औ",
+                "reading": "au",
+                "meaning": "औषधि – medicine"
+              }
+            ]
+          },
+          {
+            "id": "ne-consonants",
+            "title": "Common consonants (व्यञ्जन)",
+            "type": "alphabet",
+            "explanation": "Learn consonants in sound groups. The inherent vowel is commonly ‘a’ unless changed by a vowel sign or suppressed with halant.",
+            "items": [
+              {
+                "character": "क",
+                "reading": "ka",
+                "meaning": "कमल – lotus"
+              },
+              {
+                "character": "ख",
+                "reading": "kha",
+                "meaning": "खरायो – rabbit"
+              },
+              {
+                "character": "ग",
+                "reading": "ga",
+                "meaning": "गाडी – vehicle"
+              },
+              {
+                "character": "घ",
+                "reading": "gha",
+                "meaning": "घर – house"
+              },
+              {
+                "character": "च",
+                "reading": "cha",
+                "meaning": "चरा – bird"
+              },
+              {
+                "character": "ज",
+                "reading": "ja",
+                "meaning": "जहाज – ship"
+              },
+              {
+                "character": "ट",
+                "reading": "ṭa",
+                "meaning": "retroflex t sound"
+              },
+              {
+                "character": "त",
+                "reading": "ta",
+                "meaning": "dental t sound"
+              },
+              {
+                "character": "द",
+                "reading": "da",
+                "meaning": "दाँत – tooth"
+              },
+              {
+                "character": "न",
+                "reading": "na",
+                "meaning": "नदी – river"
+              },
+              {
+                "character": "प",
+                "reading": "pa",
+                "meaning": "पानी – water"
+              },
+              {
+                "character": "ब",
+                "reading": "ba",
+                "meaning": "बादल – cloud"
+              },
+              {
+                "character": "म",
+                "reading": "ma",
+                "meaning": "माछा – fish"
+              },
+              {
+                "character": "र",
+                "reading": "ra",
+                "meaning": "रात – night"
+              },
+              {
+                "character": "ल",
+                "reading": "la",
+                "meaning": "लुगा – clothes"
+              },
+              {
+                "character": "स",
+                "reading": "sa",
+                "meaning": "साथी – friend"
+              },
+              {
+                "character": "ह",
+                "reading": "ha",
+                "meaning": "हात – hand"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vocabulary",
+        "title": "2. First words",
+        "lessons": [
+          {
+            "id": "ne-greetings",
+            "title": "Greetings and polite words",
+            "type": "vocabulary",
+            "explanation": "These common expressions are useful in everyday Nepali.",
+            "items": [
+              {
+                "character": "नमस्ते",
+                "reading": "namaste",
+                "meaning": "hello / respectful greeting"
+              },
+              {
+                "character": "धन्यवाद",
+                "reading": "dhanyabad",
+                "meaning": "thank you"
+              },
+              {
+                "character": "कृपया",
+                "reading": "kripaya",
+                "meaning": "please"
+              },
+              {
+                "character": "माफ गर्नुहोस्",
+                "reading": "maaf garnuhos",
+                "meaning": "please forgive me / excuse me"
+              },
+              {
+                "character": "हो",
+                "reading": "ho",
+                "meaning": "yes"
+              },
+              {
+                "character": "होइन",
+                "reading": "hoina",
+                "meaning": "no"
+              }
+            ]
+          },
+          {
+            "id": "ne-nouns",
+            "title": "Useful nouns",
+            "type": "vocabulary",
+            "explanation": "Learn the written form, pronunciation and meaning together.",
+            "items": [
+              {
+                "character": "पानी",
+                "reading": "pani",
+                "meaning": "water"
+              },
+              {
+                "character": "घर",
+                "reading": "ghar",
+                "meaning": "house"
+              },
+              {
+                "character": "किताब",
+                "reading": "kitab",
+                "meaning": "book"
+              },
+              {
+                "character": "विद्यालय",
+                "reading": "vidyalaya",
+                "meaning": "school"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "grammar",
+        "title": "3. First grammar",
+        "lessons": [
+          {
+            "id": "ne-order",
+            "title": "Basic Nepali word order",
+            "type": "grammar",
+            "explanation": "A common Nepali sentence order is Subject + Object + Verb (SOV). Example: म पानी पिउँछु (Ma pani piunchhu) – I drink water.",
+            "items": [
+              {
+                "character": "म विद्यार्थी हुँ।",
+                "reading": "Ma vidyarthi hu.",
+                "meaning": "I am a student."
+              },
+              {
+                "character": "यो किताब हो।",
+                "reading": "Yo kitab ho.",
+                "meaning": "This is a book."
+              }
+            ]
+          },
+          {
+            "id": "ne-pronouns",
+            "title": "Basic pronouns",
+            "type": "grammar",
+            "explanation": "म means I, तिमी is an informal you, and तपाईं is a polite you. Choose pronouns according to relationship and respect.",
+            "items": [
+              {
+                "character": "म",
+                "reading": "ma",
+                "meaning": "I"
+              },
+              {
+                "character": "तिमी",
+                "reading": "timi",
+                "meaning": "you (informal)"
+              },
+              {
+                "character": "तपाईं",
+                "reading": "tapai",
+                "meaning": "you (polite)"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "resources": []
+  }
+}
