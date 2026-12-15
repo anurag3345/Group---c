@@ -1,0 +1,205 @@
+export const curriculumEn = {
+  code: "en",
+  scripts: [
+    {
+      id: "alphabet",
+      labelEn: "Alphabet (A–Z)",
+      labelNe: "वर्णमाला (A–Z)",
+      descEn: "The 26 letters of English with clear names and everyday starter words.",
+      descNe: "अङ्ग्रेजीका २६ अक्षरहरू, तिनका नाम र दैनिक शब्दहरू।",
+      chars: [
+        { char: "A a", reading: "ay / æ", ipa: "/eɪ/", pronEn: "Short 'a' as in 'apple' (/æ/) or long 'a' as in 'name' (/eɪ/).", pronNe: "'apple' मा छोटो 'ए' वा 'name' मा लामो 'एइ' ध्वनि।", example: "apple", exampleMeaningEn: "Apple", exampleMeaningNe: "स्याउ", distractors: ["b", "e"] },
+        { char: "B b", reading: "bee / b", ipa: "/b/", pronEn: "Press both lips together and release with voice.", pronNe: "दुवै ओठ जोडेर आवाजसहित 'ब' उच्चारण गर्नुहोस्।", example: "book", exampleMeaningEn: "Book", exampleMeaningNe: "किताब", distractors: ["d", "p"] },
+        { char: "C c", reading: "see / k,s", ipa: "/k/", pronEn: "Sounds like 'k' in 'cat' or 's' before e, i, y.", pronNe: "'cat' मा 'क' जस्तै, वा e/i अगाडि 'स' जस्तै सुनिन्छ।", example: "cat", exampleMeaningEn: "Cat", exampleMeaningNe: "बिरालो", distractors: ["g", "s"] },
+        { char: "D d", reading: "dee / d", ipa: "/d/", pronEn: "Tongue taps the ridge behind your upper teeth.", pronNe: "माथिल्लो दाँत पछाडि जिब्रो छुवाएर 'ड' उच्चारण गर्नुहोस्।", example: "day", exampleMeaningEn: "Day", exampleMeaningNe: "दिन", distractors: ["b", "t"] },
+        { char: "E e", reading: "ee / ɛ", ipa: "/iː/", pronEn: "Short 'e' in 'pen' or long 'ee' in 'see'.", pronNe: "'pen' मा छोटो 'ए' वा 'see' मा 'ई' ध्वनि।", example: "egg", exampleMeaningEn: "Egg", exampleMeaningNe: "अण्डा", distractors: ["a", "i"] },
+        { char: "I i", reading: "eye / ɪ", ipa: "/aɪ/", pronEn: "Short 'i' in 'sit' or long 'eye' in 'time'.", pronNe: "'sit' मा छोटो 'इ' वा 'time' मा 'आइ' ध्वनि।", example: "ink", exampleMeaningEn: "Ink", exampleMeaningNe: "मसी", distractors: ["e", "o"] },
+      ],
+    },
+    {
+      id: "vowels",
+      labelEn: "Short & Long Vowels",
+      labelNe: "छोटो र लामो स्वर",
+      descEn: "English vowels change between short and long sounds depending on spelling.",
+      descNe: "हिज्जेअनुसार अङ्ग्रेजी स्वर छोटो र लामो ध्वनिमा बदलिन्छन्।",
+      chars: [
+        { char: "a / a_e", reading: "æ / eɪ", ipa: "/æ/ → /eɪ/", pronEn: "'cap' (short a) becomes 'cape' (long a) with silent e.", pronNe: "'cap' को पछाडि मौन e थप्दा 'cape' बन्छ।", example: "cake", exampleMeaningEn: "Cake", exampleMeaningNe: "केक", distractors: ["ee", "oo"] },
+        { char: "i / i_e", reading: "ɪ / aɪ", ipa: "/ɪ/ → /aɪ/", pronEn: "'bit' (short i) vs 'bite' (long i).", pronNe: "'bit' (छोटो इ) र 'bite' (लामो आइ)।", example: "time", exampleMeaningEn: "Time", exampleMeaningNe: "समय", distractors: ["ae", "oa"] },
+        { char: "o / o_e", reading: "ɒ / oʊ", ipa: "/oʊ/", pronEn: "'hop' vs 'hope'.", pronNe: "'hop' र 'hope' को फरक सुन्नुहोस्।", example: "home", exampleMeaningEn: "Home", exampleMeaningNe: "घर", distractors: ["ee", "ai"] },
+      ],
+    },
+    {
+      id: "digraphs",
+      labelEn: "Digraphs (sh, ch, th)",
+      labelNe: "संयुक्त ध्वनि (sh, ch, th)",
+      descEn: "Two letters teaming up to make one distinct English sound.",
+      descNe: "दुई अक्षर मिलेर बन्ने एक विशेष अङ्ग्रेजी ध्वनि।",
+      chars: [
+        { char: "sh", reading: "sh", ipa: "/ʃ/", pronEn: "Soft 'sh' like asking someone to be quiet.", pronNe: "'श' जस्तै नरम ध्वनि (जस्तै shoe)।", example: "shoe", exampleMeaningEn: "Shoe", exampleMeaningNe: "जुत्ता", distractors: ["ch", "th"] },
+        { char: "ch", reading: "ch", ipa: "/tʃ/", pronEn: "Crisp 'ch' as in 'chair'.", pronNe: "'च' जस्तै स्पष्ट ध्वनि (जस्तै chair)।", example: "chair", exampleMeaningEn: "Chair", exampleMeaningNe: "कुर्सी", distractors: ["sh", "th"] },
+        { char: "th", reading: "θ / ð", ipa: "/θ/", pronEn: "Place tongue gently between teeth (think / this).", pronNe: "जिब्रो दाँतको बीचमा हल्का राखेर 'थ / द' उच्चारण गर्नुहोस्।", example: "thank you", exampleMeaningEn: "Thank you", exampleMeaningNe: "धन्यवाद", distractors: ["sh", "ph"] },
+      ],
+    },
+  ],
+  vocabCategories: [
+    {
+      id: "greetings",
+      labelEn: "Greetings",
+      labelNe: "अभिवादन",
+      items: [
+        { word: "Hello", reading: "he-LOH", meaningEn: "Friendly greeting anytime", meaningNe: "नमस्ते (जुनसुकै बेला)", example: "Hello, nice to meet you!", exampleMeaningEn: "Friendly first greeting", exampleMeaningNe: "नमस्ते, भेटेर खुसी लाग्यो!" },
+        { word: "Good morning", reading: "gud MOR-ning", meaningEn: "Greeting before noon", meaningNe: "शुभ प्रभात (बिहान)", example: "Good morning, how are you?", exampleMeaningEn: "Morning greeting", exampleMeaningNe: "शुभ प्रभात, कस्तो छ?" },
+        { word: "Thank you", reading: "thank yoo", meaningEn: "Expressing gratitude", meaningNe: "धन्यवाद", example: "Thank you very much for helping.", exampleMeaningEn: "Polite thanks", exampleMeaningNe: "सहयोगको लागि धेरै धन्यवाद।" },
+        { word: "Excuse me", reading: "ek-SKYOOZ mee", meaningEn: "Polite attention or apology", meaningNe: "माफ गर्नुहोस् / सुन्नुहोस् त", example: "Excuse me, where is the bus stop?", exampleMeaningEn: "Asking politely", exampleMeaningNe: "माफ गर्नुहोस्, बस स्टप कहाँ छ?" },
+      ],
+    },
+    {
+      id: "numbers",
+      labelEn: "Numbers",
+      labelNe: "सङ्ख्या",
+      items: [
+        { word: "One", reading: "wun", meaningEn: "1", meaningNe: "एक (१)", example: "I have one notebook.", exampleMeaningEn: "Single item", exampleMeaningNe: "मसँग एउटा कापी छ।" },
+        { word: "Two", reading: "too", meaningEn: "2", meaningNe: "दुई (२)", example: "Two cups of tea, please.", exampleMeaningEn: "Pair of items", exampleMeaningNe: "कृपया दुई कप चिया दिनुहोस्।" },
+        { word: "Three", reading: "three", meaningEn: "3", meaningNe: "तीन (३)", example: "There are three apples.", exampleMeaningEn: "Count of 3", exampleMeaningNe: "त्यहाँ तीनवटा स्याउ छन्।" },
+        { word: "Ten", reading: "ten", meaningEn: "10", meaningNe: "दस (१०)", example: "Class starts at ten.", exampleMeaningEn: "Count of 10", exampleMeaningNe: "कक्षा दस बजे सुरु हुन्छ।" },
+      ],
+    },
+    {
+      id: "food",
+      labelEn: "Food & Drinks",
+      labelNe: "खाना र पेय",
+      items: [
+        { word: "Water", reading: "WAW-ter", meaningEn: "Drinking water", meaningNe: "पानी", example: "I drink water every morning.", exampleMeaningEn: "Daily hydration", exampleMeaningNe: "म हरेक बिहान पानी पिउँछु।" },
+        { word: "Bread", reading: "bred", meaningEn: "Baked bread", meaningNe: "पाउरोटी", example: "She eats bread and jam.", exampleMeaningEn: "Breakfast item", exampleMeaningNe: "उनी पाउरोटी र जाम खान्छिन्।" },
+        { word: "Tea", reading: "tee", meaningEn: "Hot or iced tea", meaningNe: "चिया", example: "Would you like some tea?", exampleMeaningEn: "Polite offer", exampleMeaningNe: "के तपाईं चिया लिनुहुन्छ?" },
+        { word: "Rice", reading: "rys", meaningEn: "Cooked rice", meaningNe: "भात / चामल", example: "We eat rice for dinner.", exampleMeaningEn: "Evening meal", exampleMeaningNe: "हामी बेलुका भात खान्छौं।" },
+      ],
+    },
+    {
+      id: "family",
+      labelEn: "Family & Colors",
+      labelNe: "परिवार र रङ",
+      items: [
+        { word: "Mother", reading: "MUH-ther", meaningEn: "Female parent", meaningNe: "आमा", example: "My mother is very kind.", exampleMeaningEn: "Family member", exampleMeaningNe: "मेरी आमा धेरै दयालु हुनुहुन्छ।" },
+        { word: "Father", reading: "FAH-ther", meaningEn: "Male parent", meaningNe: "बुबा", example: "My father reads the news.", exampleMeaningEn: "Family member", exampleMeaningNe: "मेरो बुबा समाचार पढ्नुहुन्छ।" },
+        { word: "Red", reading: "red", meaningEn: "Color red", meaningNe: "रातो", example: "The red apple is sweet.", exampleMeaningEn: "Describing color", exampleMeaningNe: "रातो स्याउ गुलियो छ।" },
+        { word: "Blue", reading: "bloo", meaningEn: "Color blue", meaningNe: "नीलो", example: "Look at the blue sky.", exampleMeaningEn: "Describing color", exampleMeaningNe: "नीलो आकाश हेर्नुहोस्।" },
+      ],
+    },
+  ],
+  grammar: [
+    {
+      id: "en-svo",
+      titleEn: "1. Basic Sentence Structure (Subject + Verb + Object)",
+      titleNe: "१. आधारभूत वाक्य संरचना (कर्ता + क्रिया + कर्म)",
+      explanationEn: "English puts the verb right after the subject, before the object: 'I drink water.'",
+      explanationNe: "अङ्ग्रेजीमा कर्ताको ठ्याक्कै पछाडि क्रिया र त्यसपछि कर्म आउँछ: 'I drink water.' (म पानी पिउँछु)।",
+      pattern: "[Subject] + [Verb] + [Object]",
+      breakdown: [
+        { token: "I", roleEn: "Subject", roleNe: "कर्ता" },
+        { token: "drink", roleEn: "Verb", roleNe: "क्रिया" },
+        { token: "water", roleEn: "Object", roleNe: "कर्म" },
+      ],
+      quiz: {
+        questionEn: "Which order is correct in English?",
+        questionNe: "अङ्ग्रेजीमा सही वाक्य क्रम कुन हो?",
+        options: [
+          { en: "I drink water.", ne: "I drink water." },
+          { en: "I water drink.", ne: "I water drink." },
+          { en: "Drink I water.", ne: "Drink I water." },
+        ],
+        answerIndex: 0,
+      },
+    },
+    {
+      id: "en-articles",
+      titleEn: "2. Articles: a, an, and the",
+      titleNe: "२. आर्टिकल: a, an, र the को प्रयोग",
+      explanationEn: "Use 'a' before consonant sounds (a book), 'an' before vowel sounds (an apple), and 'the' for a specific item.",
+      explanationNe: "व्यञ्जन ध्वनि अगाडि 'a' (a book), स्वर ध्वनि अगाडि 'an' (an apple), र निश्चित वस्तुका लागि 'the' प्रयोग हुन्छ।",
+      pattern: "a book • an apple • the sun",
+      breakdown: [
+        { token: "a", roleEn: "before consonant sound", roleNe: "व्यञ्जन ध्वनि अगाडि" },
+        { token: "an", roleEn: "before vowel sound", roleNe: "स्वर ध्वनि अगाडि" },
+        { token: "the", roleEn: "specific item", roleNe: "निश्चित वस्तु" },
+      ],
+      quiz: {
+        questionEn: "Choose the correct article: ___ apple",
+        questionNe: "सही आर्टिकल छान्नुहोस्: ___ apple",
+        options: [
+          { en: "an", ne: "an" },
+          { en: "a", ne: "a" },
+          { en: "two", ne: "two" },
+        ],
+        answerIndex: 0,
+      },
+    },
+  ],
+  listening: {
+    identify: [
+      {
+        id: "en-l1",
+        audioText: "Good morning, how are you?",
+        options: [
+          { en: "Good morning, how are you?", ne: "शुभ प्रभात, कस्तो छ?" },
+          { en: "Thank you very much", ne: "धेरै धन्यवाद" },
+          { en: "I drink water", ne: "म पानी पिउँछु" },
+          { en: "Where is the station?", ne: "स्टेसन कहाँ छ?" },
+        ],
+        answerIndex: 0,
+      },
+      {
+        id: "en-l2",
+        audioText: "Thank you for helping me.",
+        options: [
+          { en: "Excuse me", ne: "माफ गर्नुहोस्" },
+          { en: "Thank you for helping me", ne: "सहयोग गर्नुभएकोमा धन्यवाद" },
+          { en: "Good night", ne: "शुभ रात्रि" },
+          { en: "One cup of tea", ne: "एक कप चिया" },
+        ],
+        answerIndex: 1,
+      },
+      {
+        id: "en-l3",
+        audioText: "I am a student.",
+        options: [
+          { en: "I eat bread", ne: "म पाउरोटी खान्छु" },
+          { en: "My mother is kind", ne: "मेरी आमा दयालु हुनुहुन्छ" },
+          { en: "I am a student", ne: "म विद्यार्थी हुँ" },
+          { en: "Two red apples", ne: "दुई रातो स्याउ" },
+        ],
+        answerIndex: 2,
+      },
+    ],
+    shadowing: [
+      { id: "en-s1", text: "Good morning! Nice to meet you.", reading: "gud MOR-ning, nys too meet yoo", meaningEn: "Polite morning greeting", meaningNe: "शुभ प्रभात! भेटेर खुसी लाग्यो।" },
+      { id: "en-s2", text: "I am learning English step by step.", reading: "eye am LUR-ning ING-glish", meaningEn: "Self introduction", meaningNe: "म चरणबद्ध रूपमा अङ्ग्रेजी सिक्दै छु।" },
+      { id: "en-s3", text: "Could I have a glass of water, please?", reading: "kud eye hav a glas uv WAW-ter", meaningEn: "Polite request", meaningNe: "कृपया एक गिलास पानी दिनुहुन्छ?" },
+    ],
+  },
+  lessons: [
+    ...[
+      ["en-1", 1, "5", "Introduction to the English Alphabet", "अङ्ग्रेजी वर्णमालाको परिचय", "Alphabet", "वर्णमाला", "overview", "English uses 26 letters (5 vowels: A, E, I, O, U and 21 consonants) in both UPPERCASE and lowercase.", "अङ्ग्रेजीमा २६ अक्षर हुन्छन्: ५ स्वर (A, E, I, O, U) र २१ व्यञ्जन, ठूला र साना दुवै रूपमा लेखिन्छन्।", [{ char: "A–Z / a–z", reading: "26 letters", meaningEn: "5 vowels + 21 consonants", meaningNe: "५ स्वर + २१ व्यञ्जन" }]],
+      ["en-2", 2, "8", "The 5 Vowels: A, E, I, O, U", "५ स्वर वर्ण: A, E, I, O, U", "Vowels", "स्वर", "alphabet", "Learn the short vowel sounds in cat, bed, sit, hot, cup.", "cat, bed, sit, hot, cup जस्ता शब्दमा स्वर ध्वनि सिक्नुहोस्।", [{ char: "A E I O U", reading: "Short & Long", meaningEn: "apple, egg, ink, orange, umbrella", meaningNe: "स्याउ, अण्डा, मसी, सुन्तला, छाता" }]],
+      ["en-3", 3, "8", "Consonants & Everyday Words", "व्यञ्जन र दैनिक शब्द", "Consonants", "व्यञ्जन", "alphabet", "Master crisp initial consonants B, C, D, F, G, H, M, N, P, S, T.", "B, C, D, F, G, H, M, N, P, S, T व्यञ्जनको स्पष्ट उच्चारण सिक्नुहोस्।", [{ char: "B / C / D", reading: "book / cat / day", meaningEn: "Everyday nouns", meaningNe: "दैनिक नाम शब्द" }]],
+      ["en-4", 4, "8", "Writing Uppercase & Lowercase Letters", "ठूला र साना अक्षर लेखन अभ्यास", "Letter Writing", "अक्षर लेखन", "writing", "Practice neat spacing and proportions on the stroke pad.", "स्ट्रोक प्याडमा सफा अक्षर लेख्ने अभ्यास गर्नुहोस्।", [{ char: "Aa Bb Cc", reading: "Capitals & lowercase", meaningEn: "Names start with capitals", meaningNe: "नाम ठूला अक्षरबाट सुरु हुन्छ" }]],
+      ["en-5", 5, "7", "Polite Greetings & Farewells", "विनम्र अभिवादन र बिदाइ", "Greetings", "अभिवादन", "vocabulary", "Use Hello, Good morning, Thank you, and Excuse me confidently.", "Hello, Good morning, Thank you र Excuse me आत्मविश्वासका साथ बोल्नुहोस्।", [{ char: "Hello / Thank you", reading: "Polite daily phrases", meaningEn: "Greetings & gratitude", meaningNe: "अभिवादन र धन्यवाद" }]],
+      ["en-6", 6, "9", "Food, Drinks & Family Nouns", "खाना, पेय र परिवार शब्दहरू", "Food & Family", "खाना र परिवार", "vocabulary", "Learn water, bread, tea, rice, mother, and father.", "water, bread, tea, rice, mother र father सिक्नुहोस्।", [{ char: "Water / Mother", reading: "WAW-ter / MUH-ther", meaningEn: "Core daily nouns", meaningNe: "दैनिक आवश्यक शब्द" }]],
+      ["en-7", 7, "8", "Common Digraphs (sh, ch, th)", "संयुक्त ध्वनि (sh, ch, th)", "Phonics", "ध्वनि विज्ञान", "alphabet", "Read two-letter teams cleanly: shoe, chair, thank you.", "shoe, chair र thank you जस्ता शब्द स्पष्ट पढ्नुहोस्।", [{ char: "sh / ch / th", reading: "shoe / chair / think", meaningEn: "Two letters, one sound", meaningNe: "दुई अक्षर, एक ध्वनि" }]],
+      ["en-8", 8, "8", "Colors & Everyday Adjectives", "रङ र दैनिक विशेषण", "Colors", "रङ", "vocabulary", "Describe things using red, blue, big, small, hot, cold.", "red, blue, big, small, hot, cold जस्ता शब्दले वर्णन गर्नुहोस्।", [{ char: "Red / Blue", reading: "Colors", meaningEn: "Adjectives go before nouns", meaningNe: "विशेषण नामको अगाडि आउँछ" }]],
+      ["en-9", 9, "7", "Numbers 1–10", "सङ्ख्या १–१०", "Numbers", "सङ्ख्या", "vocabulary", "Count cleanly from one to ten.", "one देखि ten सम्म स्पष्ट गन्नुहोस्।", [{ char: "One, Two, Three", reading: "1, 2, 3", meaningEn: "Counting basics", meaningNe: "गन्ती आधारभूत" }]],
+      ["en-10", 10, "10", "Subject + Verb + Object Sentences", "कर्ता + क्रिया + कर्म वाक्य", "Sentence Structure", "वाक्य संरचना", "grammar", "Build clean SVO statements like 'I drink water' and 'She reads books'.", "'I drink water' जस्ता सफा SVO वाक्य बनाउनुहोस्।", [{ char: "I drink water", reading: "S + V + O", meaningEn: "Subject before verb", meaningNe: "कर्ता पछि क्रिया" }]],
+      ["en-11", 11, "9", "Using Articles: a, an, the", "आर्टिकलको प्रयोग: a, an, the", "Articles", "आर्टिकल", "grammar", "Know when to choose a, an, or the.", "कहिले a, an वा the प्रयोग गर्ने सिक्नुहोस्।", [{ char: "a book / an apple", reading: "Consonant vs vowel sound", meaningEn: "Indefinite articles", meaningNe: "अनिश्चित आर्टिकल" }]],
+      ["en-12", 12, "10", "Asking Questions (Do / Where / What)", "प्रश्न सोध्ने तरिका (Do / Where / What)", "Questions", "प्रश्नहरू", "grammar", "Ask polite questions like 'Where is the station?' and 'What is your name?'.", "'Where is the station?' र 'What is your name?' जस्ता प्रश्न सोध्नुहोस्।", [{ char: "What is your name?", reading: "Question word first", meaningEn: "Polite question", meaningNe: "विनम्र प्रश्न" }]],
+      ["en-13", 13, "12", "Simple First Conversations", "सरल पहिलो कुराकानी", "Conversation", "कुराकानी", "conversation", "Introduce yourself and hold a friendly first chat!", "आत्म-परिचय दिनुहोस् र सहज पहिलो कुराकानी गर्नुहोस्!", [{ char: "Nice to meet you!", reading: "Greeting", meaningEn: "First introduction", meaningNe: "पहिलो भेटमा अभिवादन" }]],
+    ].map(([id, number, duration, titleEn, titleNe, tagEn, tagNe, type, explanationEn, explanationNe, items]) => ({
+      id, number, duration, titleEn, titleNe, tagEn, tagNe, type, explanationEn, explanationNe, items,
+      quiz: [
+        { qEn: `In "${titleEn}", what is the main focus?`, qNe: `"${titleNe}" को मुख्य विषय के हो?`, optsEn: [items[0].meaningEn, "Japanese Kanji", "Spanish ñ"], optsNe: [items[0].meaningNe, "जापानी कान्जी", "स्पेनिस ñ"], ans: 0, expEn: `This lesson focuses on ${items[0].meaningEn}.`, expNe: `यो पाठ ${items[0].meaningNe} मा केन्द्रित छ।` },
+        { qEn: "How many vowels are in the English alphabet?", qNe: "अङ्ग्रेजी वर्णमालामा कतिवटा स्वर वर्ण छन्?", optsEn: ["5 (A, E, I, O, U)", "2", "10"], optsNe: ["५ (A, E, I, O, U)", "२", "१०"], ans: 0, expEn: "A, E, I, O, and U are the 5 English vowels.", expNe: "A, E, I, O, र U ५ वटा स्वर हुन्।" },
+        { qEn: "Which sentence follows correct English SVO order?", qNe: "कुन वाक्य सही अङ्ग्रेजी क्रम (SVO) मा छ?", optsEn: ["I drink water.", "I water drink.", "Water I drink."], optsNe: ["I drink water.", "I water drink.", "Water I drink."], ans: 0, expEn: "Subject + Verb + Object is standard English order.", expNe: "कर्ता + क्रिया + कर्म सही क्रम हो।" },
+        { qEn: "Which article is used before 'apple'?", qNe: "'apple' अगाडि कुन आर्टिकल प्रयोग हुन्छ?", optsEn: ["an", "a", "at"], optsNe: ["an", "a", "at"], ans: 0, expEn: "'apple' starts with a vowel sound, so use 'an'.", expNe: "'apple' स्वर ध्वनिबाट सुरु हुने हुँदा 'an' प्रयोग हुन्छ।" },
+      ],
+    })),
+  ],
+};
